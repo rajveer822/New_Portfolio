@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;600&amp;family=Montserrat:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e6e2dc",
+                        "surface-bright": "#fff8f3",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#706f6e",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fff8f3",
+                        "on-surface-variant": "#484740",
+                        "inverse-surface": "#353026",
+                        "on-primary-container": "#716f6a",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#c9c6c0",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#785d1c",
+                        "on-background": "#201b12",
+                        "on-primary-fixed-variant": "#484743",
+                        "inverse-primary": "#c9c6c0",
+                        "surface-container-high": "#f2e7d8",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-secondary-fixed-variant": "#5b4302",
+                        "secondary-container": "#fed88b",
+                        "surface-tint": "#605e5a",
+                        "background": "#fff8f3",
+                        "surface-container": "#f8ecde",
+                        "secondary": "#755a1a",
+                        "surface-dim": "#e3d8cb",
+                        "secondary-fixed": "#ffdf9f",
+                        "on-primary-fixed": "#1c1c18",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "tertiary": "#5f5e5e",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#ece1d3",
+                        "outline-variant": "#c9c6bd",
+                        "inverse-on-surface": "#fbefe1",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#f6f3f2",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-container": "#f7f3ed",
+                        "surface-variant": "#ece1d3",
+                        "outline": "#79776f",
+                        "tertiary-fixed": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e6c277",
+                        "on-surface": "#201b12",
+                        "surface-container-low": "#fdf2e4",
+                        "on-secondary-fixed": "#261a00",
+                        "ivory-white": "#f7f3ed",
+                        "warm-beige": "#e3d8cb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px",
+                        "margin-mobile": "24px",
+                        "editorial-inset": "15vw"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-xl": ["Playfair Display"],
+                        "label-caps": ["Montserrat"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .film-grain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBMO8-WDLqjrTuZh8jddB1d-A-EcS3UILnGNEl2u8gL89JItjWJCgcg80nvCnNf3FrTkeMZ2-PXR6zfiy2dS1Jn0y1GHqemdVJfADihTSAXxuByKwLumnKi_w3eH8L12rW_Ktx9Q9fq5WYKQ5qcpHUKCAZ8nqYmjJP_goaF05396Y2vIS6dWiYTrOKOSFM3FH_oN3y7QR66XssPj7SokDbl3SBcZSC4q1TFYqlG9fNDBQaoayhpttf2Qv56wr-gIbj0RLPI5Gy_4Q);
+            opacity: 0.03
+        }
+        .editorial-inset {
+            padding-left: 15vw;
+            padding-right: 15vw
+        }
+        @media (max-width: 768px) {
+            .editorial-inset {
+                padding-left: 5vw;
+                padding-right: 5vw
+            }
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<div class="film-grain"></div>
+<main class="relative min-h-screen">
+<!-- Header -->
+<header class="sticky top-0 z-40 bg-background/80 backdrop-blur-xl border-b border-outline-variant">
+<div class="flex items-center p-4 justify-between max-w-container-max mx-auto">
+<div class="text-on-surface flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined">chevron_left</span>
+</div>
+<h2 class="text-on-surface text-lg font-bold leading-tight tracking-[-0.015em] flex-1 font-headline-md text-center">Chitra Shukla</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded h-12 bg-transparent text-on-surface p-0">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[795px] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: linear-gradient(180deg, rgba(255, 248, 243, 0) 60%, rgba(255, 248, 243, 1) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuANJ4VWgHhI0C5oJNt0H_mYVsLmPtYyQcQJgSvn5E77gCI8ePRBitIFSdVc2zpSkEaVqm1lVKAPdCc38Hgx8vyRuy9TxcR5jLZRwPWs9I38pGQcWBhDAbhlxWqAXWoaJVzcycznQvo6TJ4JF4nov1MjBSnCuVBQmyemwGlQvVsGk320xEgNEpCHIWUkjFL2ie8_bDzd6K27iBakzbWuLUYQ5hauKXGIPI0tyRDR78LV666CuZU7m2jGyvcPXzAxDtvF6_78T0yNVg')">
+</div>
+<div class="relative h-full flex flex-col justify-end editorial-inset pb-20">
+<span class="font-label-caps text-secondary mb-4 block">THE HUMAN SIDE</span>
+<h1 class="font-headline-lg text-6xl text-on-surface leading-none mb-6">An Essence <br/><i class="font-normal italic">Rooted in Culture.</i></h1>
+</div>
+</section>
+<!-- Who Is Chitra -->
+<section class="py-24 editorial-inset text-center bg-background">
+<div class="max-w-2xl mx-auto">
+<p class="font-body-lg text-primary mb-8">
+                    Beyond the glitz of the silver screen, Chitra remains a soulful seeker. Her journey is defined by a deep-rooted connection to her heritage, a relentless curiosity for life's simpler joys, and a creative spirit that transcends the boundaries of cinema. She is a woman of substance, grounded in tradition while embracing the evolving world with grace.
+                </p>
+<div class="w-16 h-px bg-secondary mx-auto"></div>
+</div>
+</section>
+<!-- Roots & Beginnings -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<span class="font-label-caps text-secondary block mb-4">ORIGINS</span>
+<h2 class="font-headline-md text-4xl mb-8">The Soil of Storytelling</h2>
+<p class="font-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        Born into a family that cherished classical arts, Chitra’s earliest memories are framed by the rhythmic sounds of temple bells and the delicate scent of jasmine. These foundational years in India were not just about learning traditions, but understanding the narrative power behind every gesture and every silence.
+                    </p>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        It is this grounding that allows her to portray complex characters with such authenticity—she doesn't just act; she draws from a deep well of lived cultural history and emotional intelligence inherited from her ancestors.
+                    </p>
+</div>
+<div class="order-1 md:order-2">
+<div class="aspect-[3/4] bg-warm-beige overflow-hidden relative shadow-2xl">
+<img alt="" class="w-full h-full object-cover grayscale opacity-80 mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVdS_bh_lXYVqyOaVRrcLPVUcflCbOJmkzxzrck1ax4_qUdX7b5Zd_FmvvyrRndQE3PMqJT1fRV2u9hvJsTrRwHM_qvb1E-VQvPwdnI-5bRtuiZ1Qtk_l0u2qRUx85hxvP7LapXvoPDxDbz-EI_WqIHhzbzB5lUE1NAjRUne7J7R4K7pCS4mDZlX2l78qEefsVu_wqKFztN0Qbj4Us7s_AxZqCqRcxp9SL_qTq4cQCUMOsti-xEJl8aXDtGcaMPZQt87fHxoEKig"/>
+<div class="absolute inset-0 border-[20px] border-white/20"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Life Beyond Cinema -->
+<section class="py-32 px-4 md:px-0 bg-background">
+<div class="text-center mb-16">
+<span class="font-label-caps text-secondary block mb-4">THE SPECTRUM</span>
+<h2 class="font-headline-md text-5xl">Rituals &amp; Respite</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 max-w-[1600px] mx-auto">
+<div class="md:col-span-2 group relative overflow-hidden h-[600px]">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC11zLS3kL7P2Tr5ZhxSBLcpcYeC-Gw8msBQRlHkCr5Qrl2u1QxhkFi8OiDcd4RUBTLnGDEs2toKAiu_2z8M5Fd63urIlooXDjDkU4jVrevQkMohKIhLsbwKBuV2Q_3BXKDi6Ko9Sy1tG08LU2B459IMSf83TF7U3Ic4T0-tEngB0xovE3z2CcHEMKf7tVkQAyFsrRr_HFaJeVJlClkjHw3_q8p14CSARknbTdOsZBxwonRh0WWcXz9W-usZf3Ruh40MAbMa6dVfg"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute bottom-10 left-10">
+<p class="font-label-caps text-white text-sm">SPIRITUALITY</p>
+<h3 class="text-white text-2xl font-headline-md">The Inner Silence</h3>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="h-1/2 group relative overflow-hidden">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzh5LEkdppBG6SYwbeqy1yth4GE4s8C9lyBjisIvQQhkbGxtQOKuYYgHC7-zSiydQSpO69AjZwgO5v6hpHp-OxFyPSZXVFTSVz97lhYDbxvPmVmyFCBU-_2GJ-J_Ngl0p6K5pQr4cZXsmtka_QQmlpkai3aB-BB8EgD7MImkj0zIH-5F9AN-y_ex8-bfT3YCKirNxgM_zv9FzAAIp0mX0nD9nU4J9ptHDrdQlLECg4BnNIv0kwZfwgaJdduYDC-YQWhsDkm9ycnw"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-6 left-6">
+<p class="font-label-caps text-white text-[10px]">WELLNESS</p>
+</div>
+</div>
+<div class="h-1/2 group relative overflow-hidden">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXazjhBNJGxxfbeJyu9lACc1_Q6_cXTJ19S_c_bSvLqK8pMEPhUhBDMdewoP3w3PWNFRblJpSIaNTZB3bBcRXdc2Y8oA0WFJr3LaCWHrm6fd-fYhMnJyHlyGGuTYRgF368eiPkz3YgOogizfbFxIp2_JpRPVRHIi0E63lHMoq_ORuGgxswKojogmq9EI_xYNmbGmH8oG7ybW7qIW5OU3DoBoSicRMZLQxNsVwEUEZGUnE2qOibh6mgfJOXXWkvOI4j__WEqJD6Zg"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-6 left-6">
+<p class="font-label-caps text-white text-[10px]">ADVOCACY</p>
+</div>
+</div>
+</div>
+<div class="group relative overflow-hidden h-[600px]">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA_iqcPbXg4vn0XK37pgaLd2Xd464oiEjQx7F2toOzhMOeDAg6IaC9r5IhmaJyIuGUN05N3b7nLUjPiUQmRfY8C7Jn_mgU6yggrlRkWcrhj327fbEcllXf5RqPzAos9HFwmaUi9uBy5WBzK7IhG_LlQfcFRwoXboVRf9jNfqhX-B9j_rpiJoYZodFUIz9ZAnKTKpIBuBXgvMMzKaaexINe20Z-mX5pWNWWbqtkiKJGamMOfOWXN7HrNqrYC6ZRQdcbjDYz9fQ0dg"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-10 left-10">
+<p class="font-label-caps text-white text-sm">WANDERLUST</p>
+<h3 class="text-white text-2xl font-headline-md">Ancient Paths</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Reflections -->
+<section class="py-32 bg-ivory-white editorial-inset text-center">
+<div class="max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8">format_quote</span>
+<blockquote class="font-headline-md text-3xl md:text-4xl text-on-surface leading-tight mb-8 italic">
+                    "Acting is my craft, but my soul is nurtured by the quiet moments—the breath before a scene, the touch of soil in my garden, and the stories told in the eyes of the people I meet."
+                </blockquote>
+<cite class="font-label-caps text-secondary not-italic">— CHITRA SHUKLA</cite>
+</div>
+</section>
+<!-- Footer Navigation -->
+<div class="flex gap-2 border-t border-outline-variant bg-background px-4 pb-10 pt-4">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+<p class="text-xs font-medium tracking-[0.015em]">Portfolio</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-on-surface" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<p class="text-xs font-medium tracking-[0.015em]">About</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">mail</span>
+<p class="text-xs font-medium tracking-[0.015em]">Contact</p>
+</a>
+</div>
+</main>
+</body></html>

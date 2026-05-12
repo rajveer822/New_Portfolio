@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;600&amp;family=Montserrat:wght@600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e6e2dc",
+                        "surface-bright": "#fff8f3",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#706f6e",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fff8f3",
+                        "on-surface-variant": "#484740",
+                        "inverse-surface": "#353026",
+                        "on-primary-container": "#716f6a",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#c9c6c0",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#785d1c",
+                        "on-background": "#201b12",
+                        "on-primary-fixed-variant": "#484743",
+                        "inverse-primary": "#c9c6c0",
+                        "surface-container-high": "#f2e7d8",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-secondary-fixed-variant": "#5b4302",
+                        "secondary-container": "#fed88b",
+                        "surface-tint": "#605e5a",
+                        "background": "#fff8f3",
+                        "surface-container": "#f8ecde",
+                        "secondary": "#755a1a",
+                        "surface-dim": "#e3d8cb",
+                        "secondary-fixed": "#ffdf9f",
+                        "on-primary-fixed": "#1c1c18",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "tertiary": "#5f5e5e",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#ece1d3",
+                        "outline-variant": "#c9c6bd",
+                        "inverse-on-surface": "#fbefe1",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#f6f3f2",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-container": "#f7f3ed",
+                        "surface-variant": "#ece1d3",
+                        "outline": "#79776f",
+                        "tertiary-fixed": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e6c277",
+                        "on-surface": "#201b12",
+                        "surface-container-low": "#fdf2e4",
+                        "on-secondary-fixed": "#261a00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px",
+                        "margin-mobile": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-xl": ["Playfair Display"],
+                        "label-caps": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "300"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                        "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .cinematic-overlay {
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%)
+        }
+        .grain-texture {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+            opacity: 0.03;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBjwPN6Jh8vqUMV8z3xG7yRw4k4BHTnD0Y679w9r-TNaMCQLS_DguK3jK2X8SVUkJhTX_FACSjYpZ8_M10FzeZmhHq3eMUZ_hCNC8QrbKvkAWURSDGaHZsGoriOBQzXv684X7iG12zvBizteSZJgg9sUrWV4_Cw-g7moj0rlvh-fEci3nkKaBN44P04Eru40k9AgHtzFypz7PtWWrdOmHWrsPy9OLOwfYAFPEWtSU4SAD994Vp_vkU7ImrE8u00vfsA9VyRw1Lzlw)
+        }
+        body {
+            min-height: 100dvh;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<div class="grain-texture"></div>
+<!-- Navigation Bar -->
+<nav class="relative flex h-auto w-full items-center justify-between bg-surface-container-lowest p-margin-mobile">
+<div class="text-on-surface flex size-12 shrink-0 items-center cursor-pointer">
+<svg fill="currentColor" height="24px" viewbox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path>
+</svg>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-full h-12 w-12 bg-transparent text-on-surface hover:bg-surface-container-low transition-colors">
+<svg fill="currentColor" height="24px" viewbox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<div class="px-margin-mobile pt-4">
+<div class="relative flex min-h-[70dvh] flex-col items-center justify-center rounded-xl bg-cover bg-center p-gutter text-center overflow-hidden" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCVD5BHO93Kb6fmKnAh1IXYlr_-AG8ihddcyXPCkjGGdBnrVUdL5DSgQ6qU6x9_6FMxZbbt8EvfU3yvU_2ib35JhA0gzpNvXe_HnqOGjvEpLO3NeRcKSoB4WFfmNukBy7IfA8VX5nOR5VEj1BSoV8m-EhVYLvcX6A_xNdJ5Ds2pL6iBgvzKkkhnA77RtTKHliBOihiQYf54eZlgKEIwwP_ZDhq4cCNnEOHcpyrWIzsO_oCooPUcosF-W6-NvAbxJAsdgrF2l3jszQ");'>
+<div class="z-10 flex flex-col gap-unit">
+<span class="font-label-caps text-secondary-fixed text-xs tracking-[0.3em] uppercase">The Visionary Horizon</span>
+<h1 class="font-headline-lg-mobile text-white mb-4">The World of Chitra</h1>
+<p class="font-body-lg text-primary-fixed max-w-lg mx-auto italic opacity-90">
+                    "An expanding universe where art, compassion, and heritage converge into a singular tapestry of purpose."
+                </p>
+</div>
+<div class="absolute bottom-10 z-10 flex flex-col items-center gap-2">
+<div class="w-px h-12 bg-gradient-to-b from-transparent via-secondary-fixed to-transparent"></div>
+<span class="font-label-caps text-primary-fixed text-[10px]">SCROLL TO EXPLORE</span>
+</div>
+</div>
+</div>
+<!-- Main Content -->
+<main class="max-w-container-max mx-auto px-margin-mobile py-16">
+<header class="flex flex-col items-center mb-16 text-center">
+<h2 class="font-headline-md text-on-surface mb-4">Ventures &amp; Initiatives</h2>
+<div class="w-12 h-px bg-secondary mb-6"></div>
+<p class="font-body-md text-on-surface-variant max-w-xl">
+                Each initiative is a pillar of Chitra's philosophy, spanning luxury aesthetics, compassionate living, and the preservation of sacred history.
+            </p>
+</header>
+<!-- Ventures Grid -->
+<div class="grid grid-cols-1 gap-16 md:grid-cols-2">
+<!-- LIFELUXURIES -->
+<div class="group flex flex-col gap-6 cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container">
+<img alt="LifeLuxuries" class="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMekkujgrtBpC_G1hb2vSmoogbLzzGj8ETF9tPuj3_0a5Co5mK3FDsO2u7HZq4X51KzLcTYqmqLCDqgJrNTSewtoNkDIibUDgD_P_EvQM7Hppz9QOfMw-gl87vCAR7IDf6BCFVuklN2njmdzP_3N0u2XlESIeWvUwzrLvDaGnNeH--qi4gLcKf7uiWS_meP4hlf7NrRQFG4uQGBDeu-SS7PSNJmc6GIJsIONrh1xrIH7lau-R2sHApyfYTmr5_zQZsVPURoebpXg"/>
+<div class="cinematic-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-gutter">
+<button class="w-fit border border-surface-container-lowest text-surface-container-lowest font-label-caps py-3 px-6 text-[10px] hover:bg-surface-container-lowest hover:text-on-background transition-all">VISIT LIFELUXURIES</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-md text-2xl text-on-surface">LIFELUXURIES</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">Luxury lifestyle and timeless aesthetics crafted for the discerning eye. Defining the essence of high-end living through refined curation.</p>
+<div class="mt-2 flex items-center gap-2 text-secondary font-label-caps text-[10px] tracking-widest border-b border-transparent group-hover:border-secondary w-fit transition-all">
+                        EXPLORE THE BRAND <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- PETSSUP -->
+<div class="group flex flex-col gap-6 cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container">
+<img alt="PetsSup" class="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-1YdM6IH35qIL3OTKNw2rM18DMjkiuiNI3EvTCDhz9R9XDc46vm6EXlH6eR4QmSciA5roc8vam0TLYHmW4TTlMfQ1hYRl-BsfeeO8uw2HFihssVMSQfqDsEla4eUdUWj7HFmRufjEQH8n_0Tst683leKj4vj738VdF7pNxH0NNoOOzs6dSEbwt1OfUxh-4HZOL2AAbuZflg440TPHtI6r_C_-WPTY6GCc4VZbYOChhyMppxUeH5-m-gGOUkHk3e_m9Wprlp6Pvg"/>
+<div class="cinematic-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-gutter">
+<button class="w-fit border border-surface-container-lowest text-surface-container-lowest font-label-caps py-3 px-6 text-[10px] hover:bg-surface-container-lowest hover:text-on-background transition-all">DISCOVER MISSION</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-md text-2xl text-on-surface">PETSSUP</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">A heartfelt initiative dedicated to animal welfare and sustainable pet care. Nurturing our companions with love and deep environmental consciousness.</p>
+<div class="mt-2 flex items-center gap-2 text-secondary font-label-caps text-[10px] tracking-widest border-b border-transparent group-hover:border-secondary w-fit transition-all">
+                        JOIN THE CAUSE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Lakshmi Venkateswara -->
+<div class="group flex flex-col gap-6 cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container">
+<img alt="Heritage Restoration" class="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3uFmR2VJlgaT4zsojZ3tua3p0G7pBY7WEJ-mQJFM93I3n99LVYFtfdi2wU9ZjtAm4PnedCzKGH7dRbr-_12-MVRGzCNbOVqlTgOJNvYyA4FZcgk3L-tN9QejMWNABFeZm0CI59m_QtBy3yVLC2dpXA2-o2MvhWqltXXhI28f47OW12kekwi79iK5Yfdsgl_Pi0mjJux1GCpVM7HavVwwu2oD0zGZXaE_WH02LEUOV4bb68kykn20eVR8gJV6Mr33Iedwhs7DaAQ"/>
+<div class="cinematic-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-gutter">
+<button class="w-fit border border-surface-container-lowest text-surface-container-lowest font-label-caps py-3 px-6 text-[10px] hover:bg-surface-container-lowest hover:text-on-background transition-all">VIEW HERITAGE</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-md text-2xl text-on-surface uppercase leading-tight">Lakshmi Venkateswara Devasthanam</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">Preserving the divine through temple restoration and cultural heritage. An act of devotion to sustain the spiritual legacy for generations to come.</p>
+<div class="mt-2 flex items-center gap-2 text-secondary font-label-caps text-[10px] tracking-widest border-b border-transparent group-hover:border-secondary w-fit transition-all">
+                        EXPLORE DEVOTION <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- VC Cine Creations -->
+<div class="group flex flex-col gap-6 cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container">
+<img alt="VC Cine Creations" class="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWroIzB-rcQubfelJEi8SjfeMoTNiiBYIvXBC7TBqASABCPrCx507wD28UeodTKncLdnWBQ8_9pb_8cB4RgnCcClr763IXlSLD-7hs4MTCY1aHU_faDxS2wVD9HoLtuSEFQOhfv-ouZG-4kUMWZc2Z2hLLzj7IXA2UE7f-BxbKBKmnKWunfBrRPpGw76aNDXTBI-5IF-3ha-UjrzTuFKsHYkzxXdoFQou_EDyc38ssi32RHbw1YGuseWqIYhyTeaKxpd885vm01Q"/>
+<div class="cinematic-overlay absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-gutter">
+<button class="w-fit border border-surface-container-lowest text-surface-container-lowest font-label-caps py-3 px-6 text-[10px] hover:bg-surface-container-lowest hover:text-on-background transition-all">WATCH CREATIONS</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-md text-2xl text-on-surface">VC CINE CREATIONS</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">An independent film studio venture committed to storytelling that moves the soul. Crafting cinematic experiences that challenge and inspire.</p>
+<div class="mt-2 flex items-center gap-2 text-secondary font-label-caps text-[10px] tracking-widest border-b border-transparent group-hover:border-secondary w-fit transition-all">
+                        SEE THE VISION <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Quote Section -->
+<section class="bg-surface-container-low py-20 px-margin-mobile flex flex-col items-center text-center border-y border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8">format_quote</span>
+<blockquote class="font-display-xl text-2xl md:text-4xl text-on-surface max-w-4xl leading-relaxed italic">
+            "True luxury is found in the depth of our contributions to the world and the elegance with which we carry our heritage."
+        </blockquote>
+<cite class="font-label-caps text-on-surface-variant mt-8 tracking-widest block not-italic">— CHITRA</cite>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-surface-container-lowest py-20 px-margin-mobile">
+<div class="max-w-container-max mx-auto grid grid-cols-1 gap-12 md:grid-cols-3">
+<div class="flex flex-col gap-6">
+<h2 class="font-headline-md text-3xl">Chitra</h2>
+<p class="font-body-md text-surface-variant/80 max-w-xs">
+                    A curated universe dedicated to the intersection of modern luxury, ancient tradition, and purposeful living.
+                </p>
+<div class="flex gap-4">
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="font-label-caps text-[10px]">INSTAGRAM</span></a>
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="font-label-caps text-[10px]">VIMEO</span></a>
+<a class="hover:text-secondary-fixed transition-colors" href="#"><span class="font-label-caps text-[10px]">LINKEDIN</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="font-label-caps text-[11px] text-secondary-fixed-dim tracking-[0.2em]">QUICK LINKS</h4>
+<ul class="flex flex-col gap-3 font-body-md text-surface-variant/60">
+<li><a class="hover:text-surface-bright transition-colors" href="#">The Portal</a></li>
+<li><a class="hover:text-surface-bright transition-colors" href="#">LifeLuxuries</a></li>
+<li><a class="hover:text-surface-bright transition-colors" href="#">PetsSup Initiative</a></li>
+<li><a class="hover:text-surface-bright transition-colors" href="#">Temple Restoration</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="font-label-caps text-[11px] text-secondary-fixed-dim tracking-[0.2em]">CONNECT</h4>
+<p class="font-body-md text-surface-variant/60">For inquiries regarding collaborations or philanthropic initiatives.</p>
+<a class="font-headline-md text-xl hover:text-secondary-fixed transition-colors border-b border-surface-variant/20 pb-2 w-fit" href="mailto:studio@chitra.com">studio@chitra.com</a>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-20 pt-8 border-t border-surface-variant/10 flex flex-col items-center justify-between gap-4 md:flex-row">
+<p class="font-label-caps text-[9px] opacity-40">© 2024 THE WORLD OF CHITRA. ALL RIGHTS RESERVED.</p>
+<p class="font-label-caps text-[9px] opacity-40">CINEMATIC LUXURY &amp; EMOTIONAL MINIMALISM</p>
+</div>
+</footer>
+</body></html>

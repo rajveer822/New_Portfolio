@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Montserrat:wght@300;600&amp;family=Inter:wght@300;400&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e6e2dc",
+                        "surface-bright": "#fff8f3",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#706f6e",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fff8f3",
+                        "on-surface-variant": "#484740",
+                        "inverse-surface": "#353026",
+                        "on-primary-container": "#716f6a",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#c9c6c0",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#785d1c",
+                        "on-background": "#201b12",
+                        "on-primary-fixed-variant": "#484743",
+                        "inverse-primary": "#c9c6c0",
+                        "surface-container-high": "#f2e7d8",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-secondary-fixed-variant": "#5b4302",
+                        "secondary-container": "#fed88b",
+                        "surface-tint": "#605e5a",
+                        "background": "#fff8f3",
+                        "surface-container": "#f8ecde",
+                        "secondary": "#755a1a",
+                        "surface-dim": "#e3d8cb",
+                        "secondary-fixed": "#ffdf9f",
+                        "on-primary-fixed": "#1c1c18",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "tertiary": "#5f5e5e",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#ece1d3",
+                        "outline-variant": "#c9c6bd",
+                        "inverse-on-surface": "#fbefe1",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#f6f3f2",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-container": "#f7f3ed",
+                        "surface-variant": "#ece1d3",
+                        "outline": "#79776f",
+                        "tertiary-fixed": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e6c277",
+                        "on-surface": "#201b12",
+                        "surface-container-low": "#fdf2e4",
+                        "on-secondary-fixed": "#261a00",
+                        // Studio Brand Colors
+                        "matte-black": "#111111",
+                        "cinematic-amber": "#FFBF00",
+                        "projector-gold": "#D6B36A"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px",
+                        "margin-mobile": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-xl": ["Playfair Display"],
+                        "label-caps": ["Montserrat"],
+                        "cinematic": ["Cinzel", "serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "300"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                        "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24
+        }
+        .film-grain {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuB2A9bu-u9Nxqs4ulP2xlS2059IjU4VRwziv_qdyRPaC1eHw2DfiK1G8L5KUc6Qd9LYXLzvVKxWBNPyRtb-DH__WkrSi3sG2yBRz4OVlWA_9w0Td_Sae-IeWjmBiPuTcGuATBWUriyDAgztC1v3eSV3UFri2bFuw_iO-kc6miKtcQdFsn8EJSMRjyo9yLvMkJVc2xRSfZADVXHKeGgiNKV6ZStBPT07Pbo3z1Ze6BaXo5rXlOBvXYzhfdnZgbTYX_yJ_qoIABnisg);
+            pointer-events: none;
+            opacity: 0.12;
+        }
+        .cinematic-shadow {
+            box-shadow: 0 0 40px -10px rgba(214, 179, 106, 0.1);
+        }
+        .editorial-underline::after {
+            content: "";
+            display: block;
+            width: 0;
+            height: 1px;
+            background: #D6B36A;
+            transition: width 0.4s ease;
+        }
+        .editorial-underline:hover::after {
+            width: 100%;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #D6B36A !important;
+            box-shadow: 0 4px 12px -2px rgba(214, 179, 106, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-matte-black text-primary-fixed selection:bg-projector-gold selection:text-matte-black font-body-md">
+<!-- Global Grain Overlay -->
+<div class="fixed inset-0 z-50 film-grain"></div>
+<!-- 1. Opening Cinematic Hero -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-matte-black">
+<div class="absolute inset-0 z-0 opacity-40">
+<img alt="Cinematic film projector background" class="w-full h-full object-cover grayscale brightness-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu1qff_F168j1GIDQ6NTsTBgiyE_1d7Qqc1Bw4vcWIZza4WRT1tMXIJGzZqdKzg5KD-hxLC2WmA7J3o_yaOBOUHKT3QLNhvGpY3bC4NVk5ilp9VRmxmj45P5I3gVnka60cuLiAOZI71XB54KASm5bYVI3TzSmr1jjGBgamEPZ3fYraDqTltCAuRwCscA6Hw3t_Zl0jHQWAyTpOPG28JFr8CAGp_oM3_MyYa9KiJlcRgBKyUYUWtnPuH5XHyxiwSP8B0NDgz3p_tQ"/>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop">
+<div class="mb-8 flex justify-center items-center gap-4">
+<div class="w-12 h-[1px] bg-projector-gold"></div>
+<span class="font-label-caps text-projector-gold uppercase tracking-[0.4em]">Est. MMXXIV</span>
+<div class="w-12 h-[1px] bg-projector-gold"></div>
+</div>
+<h1 class="font-cinematic text-surface-bright text-4xl md:text-7xl mb-6 tracking-[0.1em]">VC CINE CREATIONS</h1>
+<p class="font-headline-md italic text-primary-fixed-dim max-w-2xl mx-auto">Chitra Shukla</p>
+<div class="mt-12 flex flex-col items-center gap-8">
+<a class="group relative px-10 py-4 border border-projector-gold transition-all duration-700 hover:bg-projector-gold/10" href="#philosophy">
+<span class="font-label-caps text-projector-gold">Begin Exploration</span>
+</a>
+<div class="flex flex-col items-center gap-2 animate-bounce opacity-30">
+<span class="font-label-caps text-[10px]">Scroll</span>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Philosophy Statement -->
+<section class="relative py-24 px-margin-mobile md:px-margin-desktop bg-matte-black" id="philosophy">
+<div class="max-w-4xl mx-auto text-center">
+<span class="font-label-caps text-cinematic-amber block mb-8">OUR CORE</span>
+<h2 class="font-headline-lg text-surface-bright mb-12 italic">The Soul of the Story</h2>
+<div class="w-24 h-[1px] bg-projector-gold mx-auto mb-12"></div>
+<p class="font-body-lg text-primary-fixed-dim leading-relaxed mb-8">
+                VC Cine Creations is not merely a studio; it is a sanctuary for the narrative spirit. We believe that cinema possesses a profound power to bridge cultures, unearth hidden truths, and give voice to the unspoken experiences of our global human tapestry.
+            </p>
+<p class="font-body-md text-primary-fixed max-w-2xl mx-auto">
+                Our focus rests on cultural narratives and emerging voices, bringing authentic human experiences to the silver screen through a lens of artistic excellence and emotional honesty.
+            </p>
+</div>
+</section>
+<!-- 3. Portfolio Grid -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-[#151515]">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 border-b border-white/10 pb-8 gap-4">
+<div>
+<span class="font-label-caps text-projector-gold mb-2 block">PORTFOLIO</span>
+<h3 class="font-headline-md text-surface-bright">What We Explore</h3>
+</div>
+<div>
+<a class="font-label-caps text-primary-fixed-dim editorial-underline" href="#">View Full Archives</a>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="group relative aspect-[3/4] overflow-hidden cinematic-shadow bg-matte-black">
+<img alt="Story Development" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 scale-100 group-hover:scale-110 grayscale group-hover:grayscale-0 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK7AD3kr4pkmJ3WuFAzfLHZ3miZnL70xij0pqScJDXOJ_hjeYyXkeMUHpgqHla6duCLMH6PPt8UNhv0GD_YrapFuPmzJa9Q0e6to76LaJpT_0-bEVF8mUrivSatsbo9SZ-BuTZKMmIO4g29z0ZRMC69LqzHHDLdSXYZba8N9xLkAi88Apv7_OatL-8bsogUfFVfOmwuTPMRMsb79MB-8785LQ0SzJsF6yAa0HIM8_dWMyIktubBcfDsw6lvSsl2UGO2l-DAyMPAQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="font-label-caps text-cinematic-amber text-[10px] mb-2 block">CRAFT</span>
+<h4 class="font-headline-md text-surface-bright text-xl">Story Development</h4>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative aspect-[3/4] overflow-hidden cinematic-shadow bg-matte-black">
+<img alt="Visual Storytelling" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 scale-100 group-hover:scale-110 grayscale group-hover:grayscale-0 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsvKuNCCj7DHh39suz9PmZJaCy-TIrqmwMYO_E5SzsauuCMUwKFCe9UV0Y2gMJnUCfYPSfRlLbVAmbISiHjFNjrSiswlm3eUiNOHXaExl8zkw2FE894vNfKF_WMcdpb9cMHJXvaITGPpUvphfu5BoQU8l7vkvhbz479gCINydydRTpj2PKfo7O_AXXjm_nCkR8lQNqjFCVlHfnWzJ7_PxvfMhWNX_pKoYRrDmwX_z5cLy5sjuIHPbHyR7KPCx2pEI0Qo7pC7IEOA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="font-label-caps text-cinematic-amber text-[10px] mb-2 block">VISION</span>
+<h4 class="font-headline-md text-surface-bright text-xl">Visual Storytelling</h4>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative aspect-[3/4] overflow-hidden cinematic-shadow bg-matte-black">
+<img alt="Independent Cinema" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 scale-100 group-hover:scale-110 grayscale group-hover:grayscale-0 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5iMaXtN3LKeVOqJdyCT_eJZhmzKfXEjs2mzhGgphcO1sQYDGL13OBr6cIYDnqhWIvSwKJZoBC6K1AymppY2Fs3frDDs9-6f11oHcejpod6JlIWuV4uUMKavC5jpQeWBC7JJG2Q5QFTJ6KRYelO4r9skVzikaoATtsWMwRiNPLEFUME79DPSE0oUbbzRv2HnZ-YQ1w9WeL9faM6YFC57XcjpFDqtE5cmM0icVJU2XpEAJeOChwH7TgZWtyi27E3YjV3mnORZNyWg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="font-label-caps text-cinematic-amber text-[10px] mb-2 block">SPIRIT</span>
+<h4 class="font-headline-md text-surface-bright text-xl">Independent Cinema</h4>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative aspect-[3/4] overflow-hidden cinematic-shadow bg-matte-black">
+<img alt="Cultural Narratives" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 scale-100 group-hover:scale-110 grayscale group-hover:grayscale-0 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChQhXq207ma_8xO4OTNfNubtSn-eu8_lPaPHlRoum36I6fUNWHR9Bmx-Txo9fqXoDxTEy9t7dpJcDQUWkqNCGvvlBWKh_acrdyT_f9p6Tij3lWnwjRN4nL1TE_pnatHOTkkU1dpGGviaPcGnNP5CsG_WinN2xyt8DRYkk7Ch_2UV1bwlHGSyZJzHIjGYkyzMtm1DsHs-GHY5Mv-YUX3t2GUB-NPNVh8pVT_oiIwh5_J_mdxDSAJKp0eZPSdAAm5d3OsqSUiEK5XA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="font-label-caps text-cinematic-amber text-[10px] mb-2 block">VOICE</span>
+<h4 class="font-headline-md text-surface-bright text-xl">Cultural Narratives</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Process Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-matte-black overflow-hidden">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative order-2 lg:order-1">
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-projector-gold/5 rounded-full blur-3xl"></div>
+<div class="relative z-10 border border-white/5 p-4 bg-matte-black/50 backdrop-blur-sm">
+<img alt="Behind the scenes film set" class="w-full grayscale brightness-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKrD6FKv30gOuGf_p0UC_MJYIzcsct3mVH2jgoUaT6pRyD-ZmrtZmeo-05QDBcFtRXwsHYjcn6c0bubHiXODtNno_zE7Lm0t74r1RSXlOn-2RSzMHWbeMigbhU_iTfLmUgh5fHA6ML1_IaP0meMov7-oSKwT-fOdSSBhjH3YcEuN4NM0I2l66V15TIxkkdt5J2P1l4wGkocIF9LEQ4gPei_SHEzcVkVb1EA5POwA3uge_Z1qrm-Qw7fHlVYGiJxc8X99d4oc0pFg"/>
+</div>
+<div class="absolute -bottom-12 -right-8 p-6 bg-matte-black border border-projector-gold/20 cinematic-shadow max-w-xs hidden md:block">
+<span class="font-label-caps text-projector-gold text-[10px]">CURRENT PHASE</span>
+<p class="font-body-md text-surface-bright mt-2">Developing authentic stories that resonate across borders.</p>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<span class="font-label-caps text-projector-gold mb-6 block">OUR PROCESS</span>
+<h3 class="font-headline-lg text-surface-bright mb-10">From Idea to Cinema</h3>
+<div class="space-y-12">
+<div class="flex gap-6 group">
+<span class="font-headline-lg text-white/10 text-5xl transition-colors group-hover:text-projector-gold/20">01</span>
+<div>
+<h5 class="font-label-caps text-surface-bright mb-2 uppercase tracking-widest">Inception</h5>
+<p class="font-body-md text-primary-fixed-dim">Every masterpiece begins with a whisper. We nurture raw concepts into structured narratives while preserving their primal emotional core.</p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<span class="font-headline-lg text-white/10 text-5xl transition-colors group-hover:text-projector-gold/20">02</span>
+<div>
+<h5 class="font-label-caps text-surface-bright mb-2 uppercase tracking-widest">Alchemy</h5>
+<p class="font-body-md text-primary-fixed-dim">Transforming words into light. Our visual teams craft the specific aesthetic language that will define the project's soul.</p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<span class="font-headline-lg text-white/10 text-5xl transition-colors group-hover:text-projector-gold/20">03</span>
+<div>
+<h5 class="font-label-caps text-surface-bright mb-2 uppercase tracking-widest">Projection</h5>
+<p class="font-body-md text-primary-fixed-dim">The final reveal. We guide independent works through the high-end distribution channels that honor the creator's vision.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Submission System -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-[#0a0a0a]">
+<div class="max-w-3xl mx-auto border border-white/5 bg-matte-black p-10 md:p-20 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-projector-gold"></div>
+<div class="relative z-10">
+<h3 class="font-headline-lg text-surface-bright text-3xl md:text-4xl mb-4">Share Your Vision</h3>
+<p class="font-body-md text-primary-fixed-dim mb-12">We are always seeking the next profound narrative. If you have a story that needs to be told, let us witness it.</p>
+<form class="space-y-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="relative">
+<label class="font-label-caps text-[10px] text-projector-gold mb-2 block uppercase">Full Name</label>
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-white/20 px-0 py-3 text-surface-bright font-body-md focus:ring-0 transition-colors" placeholder="e.g. Julian Vane" type="text"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-[10px] text-projector-gold mb-2 block uppercase">Email Address</label>
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-white/20 px-0 py-3 text-surface-bright font-body-md focus:ring-0 transition-colors" placeholder="j.vane@cinema.com" type="email"/>
+</div>
+</div>
+<div class="relative">
+<label class="font-label-caps text-[10px] text-projector-gold mb-2 block uppercase">Concept Title</label>
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-white/20 px-0 py-3 text-surface-bright font-body-md focus:ring-0 transition-colors" placeholder="The working title of your work" type="text"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-[10px] text-projector-gold mb-2 block uppercase">Brief Idea</label>
+<textarea class="w-full bg-transparent border-t-0 border-x-0 border-b border-white/20 px-0 py-3 text-surface-bright font-body-md focus:ring-0 transition-colors resize-none" placeholder="Distill your vision into its emotional essence..." rows="4"></textarea>
+</div>
+<div class="pt-8">
+<button class="w-full md:w-auto px-12 py-4 bg-projector-gold text-matte-black font-label-caps text-xs tracking-[0.2em] uppercase hover:bg-cinematic-amber transition-colors duration-500 rounded" type="submit">
+                            Submit for Review
+                        </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- 6. Footer -->
+<footer class="py-20 px-margin-mobile md:px-margin-desktop bg-matte-black border-t border-white/5">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="text-center md:text-left">
+<h4 class="font-cinematic text-surface-bright text-xl tracking-[0.2em] mb-4">VC CINE CREATIONS</h4>
+<p class="font-label-caps text-white/30 text-[10px]">CHITRA SHUKLA • MUMBAI • LONDON • NEW YORK</p>
+</div>
+<div class="flex gap-10">
+<a class="font-label-caps text-primary-fixed-dim hover:text-projector-gold transition-colors text-[10px]" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-primary-fixed-dim hover:text-projector-gold transition-colors text-[10px]" href="#">VIMEO</a>
+<a class="font-label-caps text-primary-fixed-dim hover:text-projector-gold transition-colors text-[10px]" href="#">LINKEDIN</a>
+</div>
+<div class="text-center md:text-right">
+<p class="font-label-caps text-white/20 text-[10px]">© 2024 VC CINE CREATIONS. ALL RIGHTS RESERVED.</p>
+<div class="flex items-center justify-center md:justify-end mt-4 gap-2 text-white/20">
+<span class="material-symbols-outlined text-sm">movie</span>
+<span class="font-label-caps text-[9px]">INDEPENDENT CINEMA CORE</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Back to Top -->
+<div class="fixed bottom-10 right-10 z-40">
+<a class="w-12 h-12 border border-white/10 rounded-full flex items-center justify-center bg-matte-black/50 backdrop-blur-md group hover:border-projector-gold transition-all duration-500" href="#">
+<span class="material-symbols-outlined text-white/40 group-hover:text-projector-gold">arrow_upward</span>
+</a>
+</div>
+</body></html>

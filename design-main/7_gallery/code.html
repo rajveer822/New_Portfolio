@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400&amp;family=Inter:wght@300;400;500&amp;family=Montserrat:wght@600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e6e2dc",
+                        "surface-bright": "#fff8f3",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#706f6e",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fff8f3",
+                        "on-surface-variant": "#484740",
+                        "inverse-surface": "#353026",
+                        "on-primary-container": "#716f6a",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#c9c6c0",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#785d1c",
+                        "on-background": "#201b12",
+                        "on-primary-fixed-variant": "#484743",
+                        "inverse-primary": "#c9c6c0",
+                        "surface-container-high": "#f2e7d8",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-secondary-fixed-variant": "#5b4302",
+                        "secondary-container": "#fed88b",
+                        "surface-tint": "#605e5a",
+                        "background": "#fff8f3",
+                        "surface-container": "#f8ecde",
+                        "secondary": "#755a1a",
+                        "surface-dim": "#e3d8cb",
+                        "secondary-fixed": "#ffdf9f",
+                        "on-primary-fixed": "#1c1c18",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "tertiary": "#5f5e5e",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#ece1d3",
+                        "outline-variant": "#c9c6bd",
+                        "inverse-on-surface": "#fbefe1",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#f6f3f2",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-container": "#f7f3ed",
+                        "surface-variant": "#ece1d3",
+                        "outline": "#79776f",
+                        "tertiary-fixed": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e6c277",
+                        "on-surface": "#201b12",
+                        "surface-container-low": "#fdf2e4",
+                        "on-secondary-fixed": "#261a00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px",
+                        "margin-mobile": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-xl": ["Playfair Display"],
+                        "label-caps": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "300"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                        "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24
+        }
+        .cinematic-grain {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuABmZuR6eLMUV0VVzcwG0YgkthLfjM9oYWbVSxtruRW3x4OPqKPqFN-2bMUhpeXkMM-u62xqDSMSGcNxEsdru8T31vfH8w7gaXfI5aEYbg7f4WPa4-v3bwJR1qEqGCMsGZBHvszEQNv1YsiJ8iUpd3XwTKnopdFnZ9b-m0yxEMBf-vXMYieClqgpjXvQpp78y_ZorFBs27GuhXr0vocfkE5k78RTHzvYguDKuob0scTTr-lDvwc1Ir4vG2326_UC7O8-GoERJe24Q);
+            pointer-events: none
+        }
+        .editorial-shadow {
+            box-shadow: 0 30px 60px -12px rgba(22, 21, 19, 0.08)
+        }
+        .aspect-portrait {
+            aspect-ratio: 3/4
+        }
+        .aspect-cinemascope {
+            aspect-ratio: 2.39/1
+        }
+        .hover-lift {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02)
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-secondary-container/30 overflow-x-hidden">
+<!-- Global Grain Overlay -->
+<div class="fixed inset-0 cinematic-grain opacity-[0.03] z-[9999]"></div>
+<!-- Navigation -->
+<div class="relative flex h-auto w-full flex-col bg-surface-container-lowest z-50">
+<div class="flex items-center bg-surface/80 backdrop-blur-xl p-4 pb-2 justify-between border-b border-outline-variant/20 sticky top-0">
+<div class="text-on-surface flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined">list</span>
+</div>
+<h2 class="text-on-surface text-lg font-bold leading-tight tracking-[-0.015em] flex-1 font-headline-md">Chitra Shukla</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded h-12 bg-transparent text-on-surface p-0">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden bg-inverse-surface">
+<div class="absolute inset-0 opacity-60">
+<div class="w-full h-full bg-cover bg-center" data-alt="Cinematic Himalayan mountains" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDG89HQCb-bGSegv2Qc6ru3qwfRaH2yEAQcxTH4hSJlMzb8vlGkZEZOHlMJwAB-RxcGz9kdDFBpTDxlDKxEH3_MmRnCmBuBUjfi-jvAm7CbKPxWlj5nnkh9nYhF0gPAWorGgzFkSBTs8Oanvb7ANqmrX27Dh7yBz9YBF0X0G5LlMlo30Eo2Ab_gUgyy80TuiDhIzeZfQVug9d0BfuG4EVucIFlJWl6bglm-0TzFzdcho9sFES_svC8dgMt1MpiUzRYiub1_tVkl5Q');"></div>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-transparent to-transparent"></div>
+<div class="relative z-10 text-center px-4 max-w-4xl">
+<span class="font-label-caps text-surface-container-lowest opacity-70 mb-6 block">A CURATED CHRONICLE</span>
+<h1 class="font-display-xl text-surface-container-lowest mb-8">Visual Narrative</h1>
+<p class="font-body-lg text-surface-container-lowest/80 max-w-2xl mx-auto leading-relaxed">
+            A poetic journey through light, shadow, and the silent spaces between moments. A curated collection of cinematic stillness crafted for the soul.
+        </p>
+<div class="mt-12 flex justify-center gap-8">
+<button class="border border-secondary text-secondary px-10 py-4 font-label-caps hover:bg-secondary hover:text-on-secondary transition-all duration-500 rounded-full bg-transparent active:scale-95 touch-manipulation">
+                BEGIN THE JOURNEY
+            </button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-surface-container-lowest/40">expand_more</span>
+</div>
+</section>
+<!-- Category Filtering -->
+<div class="sticky top-[64px] z-40 bg-surface/90 backdrop-blur-2xl border-b border-outline-variant/10">
+<div class="max-w-screen-xl mx-auto px-6 py-8">
+<div class="flex flex-wrap justify-center gap-x-12 gap-y-6">
+<a class="font-label-caps text-on-surface border-b-2 border-secondary pb-1 tracking-[0.2em] transition-all duration-300" href="#">ALL WORKS</a>
+<a class="font-label-caps text-outline hover:text-on-surface transition-all duration-300 tracking-[0.2em]" href="#">CINEMA</a>
+<a class="font-label-caps text-outline hover:text-on-surface transition-all duration-300 tracking-[0.2em]" href="#">TRADITIONAL</a>
+<a class="font-label-caps text-outline hover:text-on-surface transition-all duration-300 tracking-[0.2em]" href="#">EDITORIAL</a>
+<a class="font-label-caps text-outline hover:text-on-surface transition-all duration-300 tracking-[0.2em]" href="#">SPIRITUAL</a>
+<a class="font-label-caps text-outline hover:text-on-surface transition-all duration-300 tracking-[0.2em]" href="#">PERSONAL</a>
+<a class="font-label-caps text-outline hover:text-on-surface transition-all duration-300 tracking-[0.2em]" href="#">TRAVEL</a>
+</div>
+</div>
+</div>
+<!-- Museum Masonry Grid -->
+<main class="max-w-screen-2xl mx-auto px-6 md:px-margin-desktop py-20">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-gutter">
+<!-- Grid Item: Large Vertical -->
+<div class="md:col-span-7 group cursor-pointer hover-lift mb-12">
+<div class="overflow-hidden bg-surface-container-low editorial-shadow mb-6">
+<img alt="The Silent Loom" class="w-full object-cover aspect-portrait scale-105 group-hover:scale-110 transition-transform duration-[2000ms] ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVsPUalpAfAx1RwNaLF6APDU7baSN1fE-R4NEia7-nIAepMnsUrIOS0P7r_PK8o2L5Of0AKqf5CiJvaBj3eJn63YzNk4XIipbZzUGq6nyQdCoSOn9IGBV_KR8VURpVB-FOZY35sJWhURzTXlOm09FnOB10V4tC4oDCD81xQDY9TOSPPQReeQ8nYSPlbOPKHzyYcWYuVXMZy-Nkxvg3Lj_M3DwG5EgMXVlCJqovWjrilm6o7uhN2OG6ASTMsCqROifItZHFRFXMIQ"/>
+</div>
+<div class="flex justify-between items-end border-l-2 border-secondary pl-4 py-2">
+<div>
+<span class="font-label-caps text-secondary text-[10px]">CINEMA &amp; NARRATIVE</span>
+<h3 class="font-headline-md text-2xl mt-1">The Silent Loom</h3>
+</div>
+<span class="font-body-md text-outline italic">001</span>
+</div>
+</div>
+<!-- Grid Item: Small Portrait Offset -->
+<div class="md:col-span-5 md:mt-48 group cursor-pointer hover-lift mb-12">
+<div class="overflow-hidden bg-surface-container-low editorial-shadow mb-6">
+<img alt="Divinity in Dust" class="w-full object-cover aspect-[4/5] scale-105 group-hover:scale-110 transition-transform duration-[2000ms] ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrnwUOrwXlKKFo8QTySVV0LppzPMBpAweKaeR1sPA5bfqaIG760QgdgUVTqm_w3esdGug-EJysyQByjXJTPgMGAhEIkT9jugLu6o9JrSfMuL_iaJRmbZtVh2lFJbA6jL5ROpzYjtSwlhOm_SMIiAqLEYhfHJserCeVhDkvk8gzrh8TWdlHLcQ3ctPVNLBFh2Yqq8CvLwppz4fTH0rThXCuTZaJ1jYUC-hx8YQJWVy82DpZAKHNM2KujpJZnzb1am0dw2EuO1Keqg"/>
+</div>
+<div class="flex justify-between items-end border-l-2 border-outline pl-4 py-2">
+<div>
+<span class="font-label-caps text-outline text-[10px]">SPIRITUAL SERIES</span>
+<h3 class="font-headline-md text-2xl mt-1">Divinity in Dust</h3>
+</div>
+<span class="font-body-md text-outline italic">002</span>
+</div>
+</div>
+<!-- Grid Item: Full Width Cinema -->
+<div class="md:col-span-12 my-12 group cursor-pointer">
+<div class="relative overflow-hidden aspect-cinemascope editorial-shadow">
+<img alt="Echoes of the Void" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[3000ms] ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaLY4lGbGrh0UFsJFJGV8V-j7Miz7TUe6kKUq0MVRHcEpGFMhZ50KcrPHC9-zImmdQrt1-skbAbCXTDh3ktQXfKkA0TPkvgNrIe5kNd78fgi-ny0Vyy1IRopHkfdqdPBFJsZli0-05_usCTsjG6-muf8DopFra_ucArYoCir2QB8V7iCsNYeYAtesM8wDAR4jQ8HKMNcs65x9PbNuB9o3aJDu4isGYGL2NvqzKdBD3aTu_mdsLCAvWGb8dF7d9_AGn95Qkl9QjUQ"/>
+<div class="absolute inset-0 bg-on-background/20 group-hover:bg-on-background/40 transition-colors duration-700"></div>
+<div class="absolute bottom-12 left-12">
+<span class="font-label-caps text-surface/80 tracking-[0.5em]">EDITORIAL TRAVEL</span>
+<h3 class="font-display-xl text-surface text-4xl md:text-6xl mt-4">Echoes of the Void</h3>
+</div>
+</div>
+</div>
+<!-- Grid Item: Medium Square -->
+<div class="md:col-span-6 group cursor-pointer hover-lift mb-12 md:-mt-24">
+<div class="overflow-hidden bg-surface-container-low editorial-shadow mb-6">
+<img alt="Weightless Legacy" class="w-full object-cover aspect-square scale-105 group-hover:scale-110 transition-transform duration-[2000ms] ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWTZmC1IGyLzqrjZMHgZRZrMsAAaJsgqdKN-_vWe_aSs4TfgT1n3FK7kHTP8W1yzWkTQ6ozAI9v9c-TcZAplhfFnMJQoohprn5Dc8TSBractLQiOquNj_8xGRkQWCFgWeeyMjcbOwKdoQjW3WmA9fbB1GI380dtnTReX5M7kg73icbqcL-hEnbUtvJRMraWX-K8o4g57mT4Y86LOPC-C-GiOJVzouLMN23bIKJlYtVxU23UzYiI1L6RuFsHjZ_jWIShOknSv8YIw"/>
+</div>
+<div class="flex justify-between items-end border-l-2 border-primary pl-4 py-2">
+<div>
+<span class="font-label-caps text-outline text-[10px]">TRADITIONAL ROOTS</span>
+<h3 class="font-headline-md text-2xl mt-1">Weightless Legacy</h3>
+</div>
+<span class="font-body-md text-outline italic">003</span>
+</div>
+</div>
+<!-- Grid Item: Portrait -->
+<div class="md:col-span-6 group cursor-pointer hover-lift mb-12 md:mt-12">
+<div class="overflow-hidden bg-surface-container-low editorial-shadow mb-6">
+<img alt="The Craft of Memory" class="w-full object-cover aspect-portrait scale-105 group-hover:scale-110 transition-transform duration-[2000ms] ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgFWD2lI98ooIiPLaDuSEkS2tpbfgr9EN6frD5iJC-Mo1sOm8rh3nldF-C4wIHOAR7gY-EWulfExo3pYLfUDQ3B6x8ZEuWL1vP-DqeciEvnp9huqaNe6biHTYp6bS8xXzCBeWZZ8BIF8J5iAVa9Ij5FJPU5Pvm45Pz9DtKv05TxGu_bJPRBKUcAWH73r9Nq_VFBDQdqUgF1OJucTN8QdWEO4aJczeoFcEFQBVCiDvFqxKYP65OGc2Vm5zej2DK7dZRdVu-pusGxA"/>
+</div>
+<div class="flex justify-between items-end border-l-2 border-secondary pl-4 py-2">
+<div>
+<span class="font-label-caps text-outline text-[10px]">PERSONAL ARCHIVE</span>
+<h3 class="font-headline-md text-2xl mt-1">The Craft of Memory</h3>
+</div>
+<span class="font-body-md text-outline italic">004</span>
+</div>
+</div>
+</div>
+<!-- Load More -->
+<div class="mt-20 flex flex-col items-center">
+<div class="w-px h-24 bg-gradient-to-b from-secondary to-transparent mb-8"></div>
+<button class="font-label-caps text-on-surface hover:text-secondary transition-colors duration-500 tracking-[0.3em] flex items-center gap-4 group/btn relative">
+            EXPLORE FURTHER
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+<div class="absolute -bottom-1 left-0 w-0 h-px bg-secondary transition-all duration-500 group-hover/btn:w-full"></div>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-surface py-24 px-6">
+<div class="max-w-screen-xl mx-auto flex flex-col items-center text-center">
+<h2 class="font-headline-md text-4xl mb-8">Chitra Shukla</h2>
+<div class="flex gap-12 mb-16">
+<a class="font-label-caps text-[10px] tracking-[0.3em] hover:text-secondary-fixed transition-colors" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-[10px] tracking-[0.3em] hover:text-secondary-fixed transition-colors" href="#">VIMEO</a>
+<a class="font-label-caps text-[10px] tracking-[0.3em] hover:text-secondary-fixed transition-colors" href="#">TWITTER</a>
+</div>
+<div class="w-full max-w-md h-px bg-surface/10 mb-12"></div>
+<div class="flex flex-col md:flex-row justify-between w-full opacity-40 font-body-md text-xs gap-4">
+<p>© 2024 CHITRA SHUKLA. ALL RIGHTS RESERVED.</p>
+<p>DESIGNED FOR THE CINEMATIC SOUL.</p>
+<div class="flex gap-6">
+<a href="#">PRIVACY</a>
+<a href="#">TERMS</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

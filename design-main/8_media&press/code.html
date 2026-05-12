@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Montserrat:wght@300;400;600&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#e6e2dc",
+            "surface-bright": "#fff8f3",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#706f6e",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface": "#fff8f3",
+            "on-surface-variant": "#484740",
+            "inverse-surface": "#353026",
+            "on-primary-container": "#716f6a",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#c9c6c0",
+            "on-error-container": "#93000a",
+            "on-secondary-container": "#785d1c",
+            "on-background": "#201b12",
+            "on-primary-fixed-variant": "#484743",
+            "inverse-primary": "#c9c6c0",
+            "surface-container-high": "#f2e7d8",
+            "on-tertiary-fixed-variant": "#474646",
+            "on-secondary-fixed-variant": "#5b4302",
+            "secondary-container": "#fed88b",
+            "surface-tint": "#605e5a",
+            "background": "#fff8f3",
+            "surface-container": "#f8ecde",
+            "secondary": "#755a1a",
+            "surface-dim": "#e3d8cb",
+            "secondary-fixed": "#ffdf9f",
+            "on-primary-fixed": "#1c1c18",
+            "on-tertiary-fixed": "#1c1b1b",
+            "tertiary": "#5f5e5e",
+            "error": "#ba1a1a",
+            "surface-container-highest": "#ece1d3",
+            "outline-variant": "#c9c6bd",
+            "inverse-on-surface": "#fbefe1",
+            "on-primary": "#ffffff",
+            "tertiary-container": "#f6f3f2",
+            "tertiary-fixed-dim": "#c8c6c5",
+            "primary-container": "#f7f3ed",
+            "surface-variant": "#ece1d3",
+            "outline": "#79776f",
+            "tertiary-fixed": "#e5e2e1",
+            "on-error": "#ffffff",
+            "secondary-fixed-dim": "#e6c277",
+            "on-surface": "#201b12",
+            "surface-container-low": "#fdf2e4",
+            "on-secondary-fixed": "#261a00",
+            "rose-gold": "#B76E79",
+            "matte-black": "#111111",
+            "ivory-white": "#f7f3ed"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "container-max": "1280px",
+            "unit": "8px",
+            "margin-desktop": "64px",
+            "gutter": "32px",
+            "margin-mobile": "24px",
+            "section-gap-lg": "128px"
+          },
+          "fontFamily": {
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "display-xl": ["Playfair Display"],
+            "label-caps": ["Montserrat"]
+          },
+          "fontSize": {
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "300" }],
+            "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["36px", { "lineHeight": "44px", "fontWeight": "400" }],
+            "display-xl": ["72px", { "lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+    .film-grain {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.03;
+      background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuC63-JrC2fnTeZs31mETrvlFdnR5SP4LefM-7Eo_PJf6P9ilvfMAt2qXouJPwlDR7M4ZSyf0muymBWCL8nHlOP83gzrEPDZgucYrEgA0e60ulkVlzdHWEdnvm6vug3xFD7BEQfVn35oDbpA26_AFS8nTQkpfSiaiZrEztwpZaNJCOSOam8NGDYI-5fFWsZTMFbLnfW6nmdMMzEn4Q_7JixqPqu1vgXKsCHJkt_eE_uvjagtkgcbkzi8khvwYPOGYbbJxCefXQ504Q)
+    }
+    .cinematic-shadow {
+      box-shadow: 0 20px 50px -10px rgba(183, 110, 121, 0.1)
+    }
+    .editorial-underline::after {
+      content: "";
+      display: block;
+      width: 0;
+      height: 1px;
+      background: #B76E79;
+      transition: width 0.4s ease
+    }
+    .editorial-underline:hover::after {
+      width: 100%
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    body {
+      background-color: #fff8f3;
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-on-surface overflow-x-hidden">
+<div class="film-grain"></div>
+<!-- Navigation -->
+<header class="fixed top-0 left-0 w-full z-50 bg-ivory-white/80 backdrop-blur-xl border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop h-20 flex items-center justify-between">
+<a class="flex items-center gap-2 group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:-translate-x-1 transition-transform">arrow_back</span>
+<span class="font-label-caps text-on-surface-variant">BACK TO MAIN</span>
+</a>
+<h2 class="font-headline-md text-2xl tracking-tighter text-on-surface">Chitra Shukla</h2>
+<div class="w-24"></div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-matte-black/40 via-transparent to-surface z-10"></div>
+<img alt="" class="w-full h-full object-cover scale-105" data-alt="A cinematic editorial portrait of actress Chitra Shukla in a high-fashion champagne silk gown. The lighting is soft and golden, emphasizing a premium ivory and rose gold aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv7b4VHUHHa1TynThL-G-0KYjvJ3UzFb81h9eMQZ2Wxg4-X4mCgi9xqgqjazZf4reRtjTd1pn-DJIiSgrygMPN5s5ggBgR0qs92Wb3GeFyRfSi_elhn8ngbs9UZAHdrloS2VwQqtnF8Z6UzITcgl_JGiVcVfUKgOh5tzYogtXsdOHPCLfqx-MepqHDzf7oTMVIchrdt9RNlhfQ6YsLnXdgWLE5K-nUD-e-BJX0LPJECNb3f0knT6ODkZXkqpIABikUwHnfwuifig"/>
+</div>
+<div class="relative z-20 text-center px-4 max-w-4xl mx-auto">
+<span class="font-label-caps text-ivory-white mb-6 block tracking-[0.4em] opacity-90">EDITORIAL &amp; MEDIA</span>
+<h1 class="font-display-xl text-white mb-8 drop-shadow-2xl">
+          In the <br/><span class="italic font-light text-rose-gold">Spotlight</span>
+</h1>
+<p class="font-body-lg text-ivory-white/90 max-w-2xl mx-auto mb-10">
+          A curated chronicle of cinematic presence, editorial excellence, and the evolution of a global artistic voice.
+        </p>
+<div class="flex justify-center">
+<a class="font-label-caps border-b border-rose-gold pb-2 text-rose-gold hover:text-white transition-colors editorial-underline" href="#featured">SCROLL TO DISCOVER</a>
+</div>
+</div>
+</section>
+<!-- Featured Interviews -->
+<section class="py-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto bg-surface-container-lowest" id="featured">
+<div class="text-center mb-24">
+<h2 class="font-headline-lg mb-4">Featured Interviews</h2>
+<div class="w-24 h-px bg-rose-gold mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-start">
+<!-- Feature 1 -->
+<div class="group relative">
+<div class="overflow-hidden rounded-lg aspect-[4/5] cinematic-shadow bg-surface-variant">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="High-end editorial close-up shot of Chitra Shukla for Vogue magazine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIyeFSw32Vf3P9-LekrHnvC9ZHooO6jVTbiQfzxduwwWsWNwMuXAx2PS18qY0RZ2769TwiRSuqZzefd-4rva6XmRXkMRkrcDUEVwog1NLW6IuufEAURwbS53wQdy22kGvEaeBV78eIHoJOEnmoq0pNWE6Jf9zMPqXasGJza2FolGFEt_9wUvLGFOR6iW-4EBoQuS74gXqhg62d7ccNSbbwnTyWS0VuqT0Kqh-KRemPlH6MQp4Vh1oINAgnACvglEzC6y_O8gCnaQ"/>
+</div>
+<div class="mt-8 space-y-4">
+<div class="flex items-center gap-4">
+<span class="font-label-caps text-rose-gold">SEPTEMBER 2023</span>
+<span class="w-8 h-px bg-outline-variant"></span>
+<span class="font-label-caps text-on-surface-variant">VOGUE INDIA</span>
+</div>
+<h3 class="font-headline-md text-3xl group-hover:text-secondary transition-colors">The New Aesthetic: Redefining the Indian Muse</h3>
+<p class="font-body-md text-on-surface-variant max-w-lg">An exclusive sit-down on the intersection of traditional heritage and modern cinematic storytelling in the age of global streaming.</p>
+<a class="inline-block font-label-caps border border-outline px-8 py-4 hover:bg-matte-black hover:text-white hover:border-matte-black transition-all" href="#">READ FULL STORY</a>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="group relative md:mt-32">
+<div class="overflow-hidden rounded-lg aspect-[4/5] cinematic-shadow bg-surface-variant">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sophisticated medium shot of Chitra Shukla for Filmfare in a library." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXFydQ4-WMqHCzODVw96PbuO8NUmSaKWSSrCtp361vVpjzdxWfPpOR5qUssAwkssBP1XTxOSTWm70DFgh0UFdFhouk05bsTZz_BQELtZnAiu-JWyAEaYg3YtNn7kr57YzPQPhgP0ClnwPPkWu-S2hVAbjv4b_1V8FR3616Ie0JSdHEZwPxq2-fjYbs7tEFgjRapO-6DIRr923SU1n4nhu6Nqerfwg5ZGW2SBDRpXSfERthKGK2ASxHXQEK9QKV0V05e3lhKyFdMA"/>
+</div>
+<div class="mt-8 space-y-4">
+<div class="flex items-center gap-4">
+<span class="font-label-caps text-rose-gold">JUNE 2023</span>
+<span class="w-8 h-px bg-outline-variant"></span>
+<span class="font-label-caps text-on-surface-variant">FILMFARE</span>
+</div>
+<h3 class="font-headline-md text-3xl group-hover:text-secondary transition-colors">Beyond the Frame: A Journey of Intent</h3>
+<p class="font-body-md text-on-surface-variant max-w-lg">Chitra discusses her shift towards character-driven narratives and the responsibility of the modern actor.</p>
+<a class="inline-block font-label-caps border border-outline px-8 py-4 hover:bg-matte-black hover:text-white hover:border-matte-black transition-all" href="#">READ FULL STORY</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Magazine Covers Slider -->
+<section class="bg-matte-black py-section-gap-lg overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop mb-16 flex flex-col md:flex-row md:items-end justify-between gap-8 max-w-container-max mx-auto">
+<div>
+<span class="font-label-caps text-rose-gold block mb-4">ARCHIVE</span>
+<h2 class="font-headline-lg text-ivory-white">Magazine Covers</h2>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 border border-ivory-white/20 flex items-center justify-center rounded-full text-ivory-white hover:border-rose-gold hover:text-rose-gold transition-colors">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 border border-ivory-white/20 flex items-center justify-center rounded-full text-ivory-white hover:border-rose-gold hover:text-rose-gold transition-colors">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 px-margin-mobile md:px-margin-desktop overflow-x-auto no-scrollbar pb-12 max-w-container-max mx-auto">
+<!-- Cover 1 -->
+<div class="flex-none w-[280px] md:w-[400px] group cursor-pointer">
+<div class="relative overflow-hidden rounded aspect-[3/4] bg-surface-variant">
+<img alt="" class="w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD76ZW4DhQVd2kSJIwKl7kgTOHc1J6WazNJ0l6rihRz2DlEWlx6DuqovrVx4qpSoXBiaIuYq89gVYcknKGOhkm6sAZu-waLDJWKNuOTQYTKOAihSndaDQG3Gmgl1XCcS6RwFndhN1t3WWeSDyl_npwczx-TwjxgjH4hJpZCSRr5ky2voD7QjZs1UmD26iWjlqNmL6X6KyQfewSY9PBahmoYDGqS7AmjIgC2gTfKLqXaP7JWjwtGnCrI3dBX8xawcRLZ62rE7IzrHA"/>
+<div class="absolute inset-0 bg-matte-black/20 group-hover:bg-matte-black/0 transition-colors duration-500"></div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="font-label-caps text-rose-gold text-[10px]">ANNIVERSARY ISSUE</p>
+<p class="font-headline-md text-xl text-ivory-white mt-1">Harper's Bazaar</p>
+</div>
+<p class="font-body-md text-ivory-white/40 italic">2022</p>
+</div>
+</div>
+<!-- Cover 2 -->
+<div class="flex-none w-[280px] md:w-[400px] group cursor-pointer">
+<div class="relative overflow-hidden rounded aspect-[3/4] bg-surface-variant">
+<img alt="" class="w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF4lzhkA6PHMuOlgBhyYvJXKoAh1-R6MmAjAePWQ6UsSwyw-SqBaM-atFFFg9OFT2wynuRpdjS1VqP6tewB-dvU1abQMVZ5-C68yVxRZLbA76vzgzQMCER41ZJBF60Dq64a_Xk4jtHrqk0QFDUX_lVgz8WVuJymrZTq87iFEhTQiLR8mudpJhrnruCuIjgniXkJZIieSDdbvsxsYKwrZwSfnNtdPr3suF5Dg6uLskwfw6uuRZuPz_ZaTMDgPcBZeYv1rMNk3M9MA"/>
+<div class="absolute inset-0 bg-matte-black/20 group-hover:bg-matte-black/0 transition-colors duration-500"></div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="font-label-caps text-rose-gold text-[10px]">THE GREEN ISSUE</p>
+<p class="font-headline-md text-xl text-ivory-white mt-1">Elle Magazine</p>
+</div>
+<p class="font-body-md text-ivory-white/40 italic">2023</p>
+</div>
+</div>
+<!-- Cover 3 -->
+<div class="flex-none w-[280px] md:w-[400px] group cursor-pointer">
+<div class="relative overflow-hidden rounded aspect-[3/4] bg-surface-variant">
+<img alt="" class="w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjMfG46vPSlEsUYBl7oZR-dSICrL6yQOMUIidYvGD4tF0vnCtiuTO892zvMGD0Ffxl-OGBoLMJPybvPQGJxabYSoxpF_Qu2z-0hBcncj8CaXVvuu5x8Oaokkdyk-njCkvpgAz-jtQg-RBxGGNbAV8TdKtVxuPjoCFBC9vxLP8MJxO6iS1aBICGsHMr8mXdzdPIx1x_bFKPPowM4FJcyRtSpinIzRvnhJzBDsW4FwmM7dP3gJLb438Tn7p-unX4oZ81oeZziZvbpw"/>
+<div class="absolute inset-0 bg-matte-black/20 group-hover:bg-matte-black/0 transition-colors duration-500"></div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<p class="font-label-caps text-rose-gold text-[10px]">SUMMER SPECIAL</p>
+<p class="font-headline-md text-xl text-ivory-white mt-1">Grazia</p>
+</div>
+<p class="font-body-md text-ivory-white/40 italic">2021</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Mentions -->
+<section class="py-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-5xl mx-auto">
+<div class="flex items-center gap-8 mb-16">
+<h2 class="font-headline-lg shrink-0">Recent Mentions</h2>
+<div class="h-px bg-outline-variant w-full"></div>
+</div>
+<div class="space-y-0">
+<!-- Item 1 -->
+<div class="group py-8 border-b border-outline-variant/30 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 hover:px-4 transition-all duration-300">
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-on-surface-variant/40">01</span>
+<div>
+<h4 class="font-headline-md text-2xl group-hover:text-rose-gold transition-colors">The Economic Times</h4>
+<p class="font-body-md text-on-surface-variant">The Rise of the Intelligent Actor: How Chitra Shukla is Choosing Impact over Volume.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-on-surface-variant">NOV 2023</span>
+<a class="material-symbols-outlined text-outline hover:text-matte-black" href="#">north_east</a>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group py-8 border-b border-outline-variant/30 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 hover:px-4 transition-all duration-300">
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-on-surface-variant/40">02</span>
+<div>
+<h4 class="font-headline-md text-2xl group-hover:text-rose-gold transition-colors">Pinkvilla</h4>
+<p class="font-body-md text-on-surface-variant">Exclusive: Behind the scenes of the highly anticipated historical drama.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-on-surface-variant">OCT 2023</span>
+<a class="material-symbols-outlined text-outline hover:text-matte-black" href="#">north_east</a>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group py-8 border-b border-outline-variant/30 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 hover:px-4 transition-all duration-300">
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-on-surface-variant/40">03</span>
+<div>
+<h4 class="font-headline-md text-2xl group-hover:text-rose-gold transition-colors">Mid-Day</h4>
+<p class="font-body-md text-on-surface-variant">Fashion Focus: Chitra Shukla's Red Carpet Mastery.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-on-surface-variant">AUG 2023</span>
+<a class="material-symbols-outlined text-outline hover:text-matte-black" href="#">north_east</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Press Kit Section -->
+<section class="py-section-gap-lg px-margin-mobile md:px-margin-desktop bg-surface-container border-y border-outline-variant/20">
+<div class="max-w-4xl mx-auto text-center">
+<span class="font-label-caps text-rose-gold block mb-6">MEDIA ASSETS</span>
+<h2 class="font-headline-lg mb-12">Download Press Kit</h2>
+<p class="font-body-lg text-on-surface-variant mb-16 max-w-2xl mx-auto">
+          Access high-resolution imagery, official biography, and brand assets for editorial use. Our press kit is regularly updated.
+        </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-10 bg-ivory-white border border-outline-variant/40 rounded-sm cinematic-shadow group cursor-pointer hover:border-rose-gold transition-colors">
+<span class="material-symbols-outlined text-4xl text-rose-gold mb-4 block">article</span>
+<h5 class="font-label-caps text-sm mb-2">OFFICIAL BIO</h5>
+<p class="text-[10px] text-on-surface-variant/60 mb-6 uppercase tracking-widest">PDF | 2.4 MB</p>
+<span class="font-label-caps text-[10px] text-rose-gold border-b border-rose-gold/20 pb-1 group-hover:border-rose-gold transition-all">DOWNLOAD</span>
+</div>
+<div class="p-10 bg-ivory-white border border-outline-variant/40 rounded-sm cinematic-shadow group cursor-pointer hover:border-rose-gold transition-colors">
+<span class="material-symbols-outlined text-4xl text-rose-gold mb-4 block">photo_library</span>
+<h5 class="font-label-caps text-sm mb-2">HI-RES STILLS</h5>
+<p class="text-[10px] text-on-surface-variant/60 mb-6 uppercase tracking-widest">ZIP | 145 MB</p>
+<span class="font-label-caps text-[10px] text-rose-gold border-b border-rose-gold/20 pb-1 group-hover:border-rose-gold transition-all">DOWNLOAD</span>
+</div>
+<div class="p-10 bg-ivory-white border border-outline-variant/40 rounded-sm cinematic-shadow group cursor-pointer hover:border-rose-gold transition-colors">
+<span class="material-symbols-outlined text-4xl text-rose-gold mb-4 block">movie</span>
+<h5 class="font-label-caps text-sm mb-2">REEL &amp; CLIPS</h5>
+<p class="text-[10px] text-on-surface-variant/60 mb-6 uppercase tracking-widest">MP4 | 88 MB</p>
+<span class="font-label-caps text-[10px] text-rose-gold border-b border-rose-gold/20 pb-1 group-hover:border-rose-gold transition-all">DOWNLOAD</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="py-24 px-margin-mobile md:px-margin-desktop border-t border-outline-variant/20 bg-ivory-white">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="text-center md:text-left">
+<h2 class="font-headline-md text-3xl mb-2">Chitra Shukla</h2>
+<p class="font-label-caps text-[10px] text-on-surface-variant/60">© 2024 ALL RIGHTS RESERVED</p>
+</div>
+<div class="flex gap-8 md:gap-12">
+<a class="font-label-caps text-xs hover:text-rose-gold transition-colors" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-xs hover:text-rose-gold transition-colors" href="#">TWITTER</a>
+<a class="font-label-caps text-xs hover:text-rose-gold transition-colors" href="#">IMDB</a>
+</div>
+<div class="text-center md:text-right">
+<p class="font-label-caps text-[10px] mb-2 text-on-surface-variant/60">PRESS INQUIRIES</p>
+<a class="font-body-md text-lg hover:text-rose-gold transition-colors" href="mailto:press@chitrashukla.com">press@chitrashukla.com</a>
+</div>
+</div>
+</footer>
+</body></html>

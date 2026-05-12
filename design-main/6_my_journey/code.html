@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Journey | Chitra Shukla</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;600&amp;family=Montserrat:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#e6e2dc",
+                        "surface-bright": "#fff8f3",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#706f6e",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fff8f3",
+                        "on-surface-variant": "#484740",
+                        "inverse-surface": "#353026",
+                        "on-primary-container": "#716f6a",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#c9c6c0",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#785d1c",
+                        "on-background": "#201b12",
+                        "on-primary-fixed-variant": "#484743",
+                        "inverse-primary": "#c9c6c0",
+                        "surface-container-high": "#f2e7d8",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-secondary-fixed-variant": "#5b4302",
+                        "secondary-container": "#fed88b",
+                        "surface-tint": "#605e5a",
+                        "background": "#fff8f3",
+                        "surface-container": "#f8ecde",
+                        "secondary": "#755a1a",
+                        "surface-dim": "#e3d8cb",
+                        "secondary-fixed": "#ffdf9f",
+                        "on-primary-fixed": "#1c1c18",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "tertiary": "#5f5e5e",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#ece1d3",
+                        "outline-variant": "#c9c6bd",
+                        "inverse-on-surface": "#fbefe1",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#f6f3f2",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "primary-container": "#f7f3ed",
+                        "surface-variant": "#ece1d3",
+                        "outline": "#79776f",
+                        "tertiary-fixed": "#e5e2e1",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#e6c277",
+                        "on-surface": "#201b12",
+                        "surface-container-low": "#fdf2e4",
+                        "on-secondary-fixed": "#261a00",
+                        "champagne-gold": "#D6B36A"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "32px",
+                        "margin-mobile": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "headline-lg": ["Playfair Display", "serif"],
+                        "headline-md": ["Playfair Display", "serif"],
+                        "headline-lg-mobile": ["Playfair Display", "serif"],
+                        "display-xl": ["Playfair Display", "serif"],
+                        "label-caps": ["Montserrat", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "300"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                        "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .grain-overlay {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDiwrMvPYkk-kjCCX0me-Xu9DHCjxXVyfh0wdepFPc4DeoaiRXL-_HoCbyoekbF0Z9_vu4W9USoZCrpRmt_sO-C6l-a5ewWo1fNTujEwJp3vHAqInjKbWqkPAdJANGw960K-AvYCW8KRSiHVybImE6JKpJlVpAFcO2couNEaMfa8w9Qtc9LOPiuJ5WseaycxJobE4MfvuUhedkZPuKhEH1IcGXeZo3LnbyMwsy4RsqHmQadedusOMMtBtTXVZMUByPXc4BXFW7B7w);
+            opacity: 0.03;
+            pointer-events: none
+        }
+        .editorial-shadow {
+            box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.05)
+        }
+        .glass-nav {
+            backdrop-filter: blur(30px);
+            background-color: rgba(255, 248, 243, 0.8)
+        }
+        .handwritten {
+            font-family: "Playfair Display", serif;
+            font-style: italic
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, #D6B36A 0%, #79776f 100%)
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface overflow-x-hidden selection:bg-champagne-gold selection:text-white">
+<div class="grain-overlay fixed inset-0 z-50"></div>
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 w-full z-40 px-gutter py-6 flex justify-between items-center glass-nav border-b border-outline-variant/20">
+<a class="flex items-center gap-2 group transition-all duration-500" href="#">
+<span class="material-symbols-outlined text-primary group-hover:-translate-x-1 transition-transform">arrow_back</span>
+<span class="font-label-caps uppercase text-[10px] tracking-widest text-primary">Return to Sanctuary</span>
+</a>
+<div class="font-label-caps text-secondary">CHITRA SHUKLA</div>
+</nav>
+<!-- Fullscreen Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/20 to-background z-10"></div>
+<img class="w-full h-full object-cover grayscale opacity-40 scale-105" data-alt="A soulful, close-up black and white portrait of a woman reflecting deep emotion and wisdom. She is set against a soft, out-of-focus background with cinematic lighting that highlights the textures of her skin and the thoughtful expression in her eyes. The overall mood is one of cinematic luxury and timeless grace, consistent with an ivory and champagne gold color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd55xj0CKiUjBpyuOX_yTgcqIf_RDhIK01LqTywrR7PGlk0zui1-IORDcuPFrF1SDshxYElmsXzW3wC5JZYnxktVz3hH-WHO2foI6l1B0GyAsQJIkNSs60T5f4ezTrS1I5-3SHF5Yr_Xh08DSIWaMlwlfbvtBM9woGE5P8rRcgsBJW1Srb53sR5nQgsrbUDsPxxQQS7voGV-e2EnZ4T63YLLLNNvrI0vA1gPzLjLohAK2xXtdT0TY45XW0Antm9tiloeCXKqRzRA"/>
+</div>
+<div class="relative z-20 text-center px-margin-mobile">
+<p class="font-label-caps text-secondary mb-6 tracking-[0.4em] uppercase opacity-80">A Narrative of Soul</p>
+<h1 class="font-display-xl text-on-surface italic mb-8">My Journey</h1>
+<div class="w-px h-24 bg-gradient-to-b from-champagne-gold to-transparent mx-auto mt-12 opacity-50"></div>
+</div>
+</section>
+<!-- Timeline Introduction -->
+<section class="py-24 px-gutter max-w-5xl mx-auto text-center">
+<h2 class="font-headline-lg text-on-surface mb-8">The Sacred Arc</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto italic">
+            "Life is not measured by the breaths we take, but by the moments that take our breath away. This is the map of my heart, etched in stardust and struggle."
+        </p>
+</section>
+<!-- The Narrative Timeline -->
+<main class="relative py-24">
+<!-- Center vertical line for desktop -->
+<div class="hidden lg:block absolute left-1/2 top-0 bottom-0 w-[1px] timeline-line opacity-30 transform -translate-x-1/2"></div>
+<!-- Milestone 1: Beginnings -->
+<div class="relative mb-32 px-gutter">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="lg:pr-16 order-2 lg:order-1 lg:text-right">
+<span class="font-label-caps text-champagne-gold block mb-4">1990 — 2004</span>
+<h3 class="font-headline-md text-on-surface mb-6">Beginnings</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed mb-6">
+                        Rooted in the simplicity of my childhood home, where every dream was nurtured by the quiet strength of family. These were years of innocence and silent aspirations under the golden sun.
+                    </p>
+<p class="handwritten text-secondary italic border-t border-outline-variant/30 pt-4 inline-block">
+                        "Everything started with a simple, unwavering belief."
+                    </p>
+</div>
+<div class="order-1 lg:order-2 relative group">
+<div class="aspect-[4/5] overflow-hidden rounded-lg editorial-shadow">
+<img class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110" data-alt="A vintage-inspired, cinematic photograph of a dusty, sun-drenched childhood home in a rural setting. The image uses warm, golden-hour lighting and a soft-focus editorial style. The color palette is dominated by warm beiges, sandstones, and ivory whites, creating a feeling of nostalgia and atmospheric depth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3gLHRT2TI9S7V4EyLuJXEJkdtYhZk23e1wr6vIWgCiRerAOwZujtJmuyv0qjNSiNbOvdvUOOdyn_TRj6MAMLnY_iA59vODtGnemc9LAjLTDGzmxUjmyZNZ8K7bK3eT-bV6bgRTl5iJC5iVxMPJeEXaDwpyLSRueiAf411ShyOREP3QrR36Qhn0ZYYn-OFDX3eDFm02JPl7aOSxM1T6cZb1I7DYDnEKLhLfd_Jf0XnJlVxg3NYFiml1Ox7Poxp5scNOD6XgcV3JA"/>
+</div>
+<!-- Timeline Dot -->
+<div class="hidden lg:block absolute top-1/2 -left-[calc(theme(spacing.gutter)+1px)] w-4 h-4 rounded-full bg-champagne-gold shadow-[0_0_15px_rgba(214,179,106,0.6)] transform -translate-y-1/2 -translate-x-1/2"></div>
+</div>
+</div>
+</div>
+<!-- Milestone 2: Struggles -->
+<div class="relative mb-32 px-gutter">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="relative group">
+<div class="aspect-video overflow-hidden rounded-lg editorial-shadow">
+<img class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110" data-alt="A moody, cinematic shot of a dark, rain-streaked window overlooking a distant, blurred city skyline at dusk. The lighting is low-key with subtle glows of ivory and deep charcoal. The composition emphasizes emotional weight and solitude, maintaining a refined editorial aesthetic with atmospheric grain." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLArYNYlkkV8RxUXzuuc-lmlJBi5YWayZZ-RuNPS0_prMRVZvUd11VvcZdIulMCnW6qbHS1jIdIHekkIMfOPqRZ7pKabq-h1XWai8H7kRExAkqIfAsgXqBawd5h23dsxC6WHdjg1rc7Pn4Zvs5TxO9g3atdFdnRBTMpvhkbNvTZSqABay-XNQwKha9IYWNoOkVO3GMHLWYeHPWSJ8umcj1FAkU9U2VG0CeUS4vlN-oPcDVYL_QbfDQzsNthmj6vKS7SY7vSSaWsg"/>
+</div>
+<!-- Timeline Dot -->
+<div class="hidden lg:block absolute top-1/2 -right-[calc(theme(spacing.gutter)+1px)] w-4 h-4 rounded-full bg-outline transform -translate-y-1/2 translate-x-1/2"></div>
+</div>
+<div class="lg:pl-16">
+<span class="font-label-caps text-champagne-gold block mb-4">2005 — 2011</span>
+<h3 class="font-headline-md text-on-surface mb-6">Struggles</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed mb-6">
+                        The furnace of growth. Navigating through shadows of doubt and the cold winds of rejection. These years taught me that the most beautiful diamonds are forged under the most intense pressure.
+                    </p>
+<p class="handwritten text-secondary italic border-t border-outline-variant/30 pt-4 inline-block">
+                        "In the darkness, I found my own light."
+                    </p>
+</div>
+</div>
+</div>
+<!-- Milestone 3: Breakthroughs -->
+<div class="relative mb-32 px-gutter">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="lg:pr-16 order-2 lg:order-1 lg:text-right">
+<span class="font-label-caps text-champagne-gold block mb-4">2012 — 2017</span>
+<h3 class="font-headline-md text-on-surface mb-6">Breakthroughs</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed mb-6">
+                        The tide turned. Recognition met readiness. A series of serendipitous encounters led to the first major platform for my voice to be heard globally. The world began to listen.
+                    </p>
+<p class="handwritten text-secondary italic border-t border-outline-variant/30 pt-4 inline-block">
+                        "Preparation meets the perfect moment."
+                    </p>
+</div>
+<div class="order-1 lg:order-2 relative group">
+<div class="aspect-square overflow-hidden rounded-lg editorial-shadow max-w-md ml-auto">
+<img class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110" data-alt="A high-fashion, cinematic shot of a theater spotlight cutting through a dusty, dark atmosphere to reveal a single microphone on a stage. The palette is minimalist ivory and deep matte black, with a champagne gold glow surrounding the light source. It captures the moment of professional breakthrough with museum-like clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASSZgIXuOWAcUcig-CLhQYamjFoBispqN-KSG4Nlgmgi8uW5koEGI6GmkXEWnh5l8OrzqjLn6TVEolQJvhyhxZhzfrwZ7r4iwF5Zao060w8cG329zPTT4R4cgkuFRVnGwI1T5hF1D4YMLehZKy4WPabWwU_nS58ciacqartwgqYEDADAVfJkZPaFo-HvJYthVxxoJF4G-fJs0tkDDNKm5dEhHbM0LIDTgMpqsAL_eChBBWYGC6LBNstau_mwq8z9y2EhEJtWS20Q"/>
+</div>
+<!-- Timeline Dot -->
+<div class="hidden lg:block absolute top-1/2 -left-[calc(theme(spacing.gutter)+1px)] w-4 h-4 rounded-full bg-champagne-gold transform -translate-y-1/2 -translate-x-1/2"></div>
+</div>
+</div>
+</div>
+<!-- Milestone 4: Transformation -->
+<div class="relative mb-32 px-gutter">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="relative group">
+<div class="aspect-[16/10] overflow-hidden rounded-lg editorial-shadow">
+<img class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110" data-alt="An abstract, ethereal photograph of silk fabric flowing through the air, backlit by soft, diffused light. The textures are liquid-like, with a palette of ivory-white, warm-beige, and champagne-gold. The mood is one of graceful transformation and spiritual evolution, captured with a cinematic OTT aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUUCPtj2v-pN8EFgo7GGN_YqRaoOCBv-bTjEqOMd2frWlXJwGCGJSeB2k29DVBH6xPLHESxGKfGs42qgXpQDfAHwiPxyeASbvkveJsaIFEuwsjvZhFJz7jqQ2r0yvneLjmSBuiaXViGKsryGbp_9B3FhWC08Oe7gICzW2QSNtN--k8HnCnPMNbf5P7TNiTe4tokTuX-5hn5fcudtgOAJrUzj2td59EHm3uPco4K-woOk4Ayncacnz-65gunEAOBAKDjyWidzLfMA"/>
+</div>
+<!-- Timeline Dot -->
+<div class="hidden lg:block absolute top-1/2 -right-[calc(theme(spacing.gutter)+1px)] w-4 h-4 rounded-full bg-outline transform -translate-y-1/2 translate-x-1/2"></div>
+</div>
+<div class="lg:pl-16">
+<span class="font-label-caps text-champagne-gold block mb-4">2018 — 2021</span>
+<h3 class="font-headline-md text-on-surface mb-6">Transformation</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed mb-6">
+                        Beyond the professional, a spiritual awakening. Shedding old skins to embrace a more holistic, grounded version of myself. Finding beauty in the quiet gaps between the triumphs.
+                    </p>
+<p class="handwritten text-secondary italic border-t border-outline-variant/30 pt-4 inline-block">
+                        "Becoming is more important than being."
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Voice of Gratitude Section -->
+<section class="bg-primary-container py-24 px-gutter relative overflow-hidden">
+<div class="absolute top-0 right-0 w-96 h-96 bg-champagne-gold/5 rounded-full blur-[120px] -mr-48 -mt-48"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-fixed-dim/5 rounded-full blur-[120px] -ml-48 -mb-48"></div>
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<span class="font-label-caps text-secondary mb-12 block">THE FINAL WORD</span>
+<blockquote class="font-headline-lg text-3xl md:text-headline-lg text-on-surface leading-tight italic mb-16">
+                "My legacy is not found in the awards I hold, but in the roots I never forgot. I am a tapestry woven from every hand that ever held mine."
+            </blockquote>
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 rounded-full border border-champagne-gold flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-champagne-gold" data-weight="fill">favorite</span>
+</div>
+<h4 class="font-headline-md text-2xl mb-2">Chitra Shukla</h4>
+<p class="font-label-caps text-secondary text-[10px]">PHILANTHROPIST &amp; STORYTELLER</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="py-12 border-t border-outline-variant/30 px-gutter bg-surface-container-low">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-label-caps text-[10px] text-secondary tracking-widest">
+                © 2024 CHITRA SHUKLA • ALL RIGHTS RESERVED
+            </div>
+<div class="flex gap-8">
+<a class="font-label-caps text-[10px] text-primary hover:text-champagne-gold transition-colors" href="#">ARCHIVE</a>
+<a class="font-label-caps text-[10px] text-primary hover:text-champagne-gold transition-colors" href="#">CONTACT</a>
+<a class="font-label-caps text-[10px] text-primary hover:text-champagne-gold transition-colors" href="#">PRESS</a>
+</div>
+<div class="flex gap-4">
+<a class="w-8 h-8 rounded-full border border-outline-variant/50 flex items-center justify-center hover:border-champagne-gold transition-all" href="#">
+<span class="material-symbols-outlined text-sm text-secondary">share</span>
+</a>
+</div>
+</div>
+</footer>
+<!-- Fixed Bottom Progress (Cinematic Detail) -->
+<div class="fixed bottom-0 left-0 w-full h-1 bg-surface-container-highest z-50">
+<div class="h-full bg-champagne-gold w-1/3 shadow-[0_-2px_10px_rgba(214,179,106,0.5)]"></div>
+</div>
+</body></html>

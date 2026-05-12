@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chitra Shukla | Cinema Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Inter:wght@300;400;600&amp;family=Montserrat:wght@600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "primary-fixed": "#e6e2dc",
+                "surface-bright": "#fff8f3",
+                "error-container": "#ffdad6",
+                "on-tertiary-container": "#706f6e",
+                "on-secondary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "surface": "#fff8f3",
+                "on-surface-variant": "#484740",
+                "inverse-surface": "#353026",
+                "on-primary-container": "#716f6a",
+                "on-tertiary": "#ffffff",
+                "primary-fixed-dim": "#c9c6c0",
+                "on-error-container": "#93000a",
+                "on-secondary-container": "#785d1c",
+                "on-background": "#201b12",
+                "on-primary-fixed-variant": "#484743",
+                "inverse-primary": "#c9c6c0",
+                "surface-container-high": "#f2e7d8",
+                "on-tertiary-fixed-variant": "#474646",
+                "on-secondary-fixed-variant": "#5b4302",
+                "secondary-container": "#fed88b",
+                "surface-tint": "#605e5a",
+                "background": "#fff8f3",
+                "surface-container": "#f8ecde",
+                "secondary": "#755a1a",
+                "surface-dim": "#e3d8cb",
+                "secondary-fixed": "#ffdf9f",
+                "on-primary-fixed": "#1c1c18",
+                "on-tertiary-fixed": "#1c1b1b",
+                "tertiary": "#5f5e5e",
+                "error": "#ba1a1a",
+                "surface-container-highest": "#ece1d3",
+                "outline-variant": "#c9c6bd",
+                "inverse-on-surface": "#fbefe1",
+                "on-primary": "#ffffff",
+                "tertiary-container": "#f6f3f2",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "primary-container": "#f7f3ed",
+                "surface-variant": "#ece1d3",
+                "outline": "#79776f",
+                "tertiary-fixed": "#e5e2e1",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#e6c277",
+                "on-surface": "#201b12",
+                "surface-container-low": "#fdf2e4",
+                "on-secondary-fixed": "#261a00",
+                "champagne-gold": "#D6B36A",
+                "matte-black": "#111111"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "container-max": "1280px",
+                "unit": "8px",
+                "margin-desktop": "64px",
+                "gutter": "32px",
+                "margin-mobile": "24px",
+                "editorial-inset": "15vw",
+                "section-gap-lg": "12rem",
+                "section-gap-sm": "6rem"
+            },
+            "fontFamily": {
+                "body-md": ["Inter"],
+                "body-lg": ["Inter"],
+                "headline-lg": ["Playfair Display"],
+                "headline-md": ["Playfair Display"],
+                "headline-lg-mobile": ["Playfair Display"],
+                "display-xl": ["Playfair Display"],
+                "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "300"}],
+                "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #111111;
+            color: #f7f3ed;
+            font-family: "Inter", sans-serif;
+            overflow-x: hidden;
+            min-height: 100dvh;
+        }
+        .film-grain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+            opacity: 0.04;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBcQwbtGzHQEx6Yh23af4oryl2vpFuH7DtytZUOAaXHCqSJR9zowfQOCKJ9RwsbsUm6r6pyXORGx3e6EIpT6ch7V-WonpsH666RbMjQbovfcQQ0pK5APdaZ068tdPL8jtnIzZQlk0ZpSN_UeT6tV03PNS68Lol5NQqHBTdPjLkoG3HOIcWEpWA-UaPSaFLEfr6gD_MGZyOSutXbiambn71_ohE1gN8JnlkHJOzMmnglqfVa4h-OsQ2tx95O-3eLAkVzMXIu94-Ttw);
+        }
+        .nav-blur {
+            backdrop-filter: blur(20px);
+            background-color: rgba(17, 17, 17, 0.8);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-champagne-gold selection:text-matte-black">
+<div class="film-grain"></div>
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-40 px-margin-mobile md:px-margin-desktop py-6 flex justify-between items-center nav-blur border-b border-white/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-champagne-gold" style="font-variation-settings: 'FILL' 1;">movie</span>
+<span class="font-label-caps text-on-primary text-[10px] md:text-label-caps uppercase tracking-[0.3em]">Chitra Shukla</span>
+</div>
+<div class="flex gap-4 md:gap-12 items-center">
+<a class="hidden md:block font-label-caps text-[10px] uppercase tracking-widest text-on-primary hover:text-champagne-gold transition-colors" href="#">Filmography</a>
+<a class="hidden md:block font-label-caps text-[10px] uppercase tracking-widest text-on-primary hover:text-champagne-gold transition-colors" href="#">Gallery</a>
+<a class="hidden md:block font-label-caps text-[10px] uppercase tracking-widest text-on-primary hover:text-champagne-gold transition-colors" href="#">About</a>
+<button class="material-symbols-outlined text-on-primary">menu</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen w-full flex items-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent z-10"></div>
+<div class="absolute inset-0 bg-black/40 z-10"></div>
+<img alt="Cinematic Portrait" class="w-full h-full object-cover" data-alt="A grand cinematic portrait of actress Chitra Shukla in a high-fashion period costume, standing in a dimly lit heritage theater. The atmosphere is filled with subtle haze and golden light-beams cutting through the darkness. Her expression is one of quiet strength and elegance, mirroring a high-end editorial spread. The color palette is dominated by deep blacks, rich mahoganies, and shimmering champagne gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqn6R2HbQyKrT8jNAHpX7JgBAPa_SxsCIaVH5V2zPN5HFJ433LrHxgrNR2RwmsVsEjkmjWOHCNJ7p8rh1ou44DmP7mX9zvrGcL2Psklc_BHcEiYVJbGY-g-G57mYZMA7R_ejm8IfNky_WdDl0biXUKACxVOZSidsDYojrHTmeue5WFt0Ld1xLZcvEUKhc0AIVgFObzYdA7JbhN_xcwa5QKlRnUaArHNSqv-eeeGfIO54la56nwlb1zD8dq1on2Rvew2s2WDnzfIg"/>
+</div>
+<div class="relative z-20 px-margin-mobile md:px-editorial-inset pb-24 md:pb-32">
+<p class="font-label-caps text-champagne-gold text-xs md:text-sm tracking-[0.5em] mb-4 uppercase">The Art of Storytelling</p>
+<h1 class="font-headline-lg text-6xl md:text-display-xl text-on-primary mb-6">Cinema</h1>
+<p class="max-w-xl text-on-primary/70 font-body-lg">Exploring the emotional landscapes and visual poetry of Chitra Shukla's journey across the silver screen.</p>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20">
+<span class="material-symbols-outlined text-champagne-gold animate-bounce">expand_more</span>
+</div>
+</header>
+<!-- Filmography Grid -->
+<section class="py-section-gap-lg px-margin-mobile md:px-editorial-inset bg-matte-black">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 md:mb-20 gap-4">
+<h2 class="font-headline-lg text-on-primary text-4xl md:text-headline-lg">Filmography</h2>
+<p class="text-champagne-gold/60 font-label-caps text-[10px] tracking-widest uppercase">Chronicles of Performance • 2017 — 2024</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Film Card 1 -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-sm border border-white/5">
+<img alt="The Wedding Gift" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZcHCwGwb7-S9rAh_012FIEOuiCO4dz1eRZHzQNKdGGlwHfk4Ppt82f-wRlc_yhmQj1lNmaZsaP0k7gYCwUK6jRic75unCCp0KuLRc0nZQab8OV_qD8xBHQSJFZqJGFvDWCXVKq7Sg4NVgq_hTeqOwPtmxWyqT7AMImezhiq7oCMhFQpL-iK0gAG-ml6vSevMfV4be_0QTyQ9_Fxt71KZUzkJOEYFsfMYn4nDhcR8kFpGgDcIp70opldpPKuUb1DTCbR--IbWWow"/>
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<p class="font-label-caps text-champagne-gold text-[10px] tracking-widest mb-2 uppercase">Drama / Romance</p>
+<h3 class="font-headline-md text-on-primary text-2xl mb-1">The Wedding Gift</h3>
+<div class="flex justify-between items-center w-full mt-4">
+<p class="text-on-primary/60 text-xs italic">Role: Vidya (2022)</p>
+<span class="material-symbols-outlined text-champagne-gold text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Film Card 2 -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-sm border border-white/5">
+<img alt="Unstoppable" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi4yRnX9SzOPqFzPlzwgCLEIPX8MXW-tCTThfmK1GvlAc2d9FghDV7zgeLnUMYZGK821aRPygvW9Q95n_ueYzipn-VpQ5lz6KtqB_Y11JcFZVzn0_o1wE-Sj-njjvB8b1iToExrknnmFbujrrvtSqh6eCaigYagWXTcSRnV5DigFKVvYSBSzWMxrJ3B-_qVYwLZvHvvwwpswtnT649RHrNzBKa2rU3l77FG1zzenUtbX64VZVazPhSPOn7bWX3PNJYHPfLEPZPRw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<p class="font-label-caps text-champagne-gold text-[10px] tracking-widest mb-2 uppercase">Action / Thriller</p>
+<h3 class="font-headline-md text-on-primary text-2xl mb-1">Unstoppable</h3>
+<div class="flex justify-between items-center w-full mt-4">
+<p class="text-on-primary/60 text-xs italic">Role: ACP Arjun (2021)</p>
+<span class="material-symbols-outlined text-champagne-gold text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Film Card 3 -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-sm border border-white/5">
+<img alt="Maa Vintha Gaadha Vinuma" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKjUg_MTIrctLxvkZdqIWKU-MZbVH9ZHFji9LR_azmGpmXWoo8FZ1nf_l6n6EQI6UiKLv2-MjqkRkNJPocH-bG6Fxeyw31IJEAIELBJC-vAaOzwLIpkgJWzc017IAdPZmzOke7tLEYmvhhEh3BDq1No8L-151u-YYo-hltrbJbZHSn2AhpkfFlc1g1hxlYoa0cT3ZrOFGhXpXEBuVlBzB6MjX40roQaCoHZ81HZ2Jipfbx8Ye1wb4ALxH6bEeVlIYRXYIemgR7wA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<p class="font-label-caps text-champagne-gold text-[10px] tracking-widest mb-2 uppercase">Romantic Comedy</p>
+<h3 class="font-headline-md text-on-primary text-2xl mb-1">Maa Vintha Gaadha Vinuma</h3>
+<div class="flex justify-between items-center w-full mt-4">
+<p class="text-on-primary/60 text-xs italic">Role: Vineetha (2020)</p>
+<span class="material-symbols-outlined text-champagne-gold text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Iconic Characters Showcase -->
+<section class="bg-[#1a1a1a] py-section-gap-lg">
+<div class="max-w-screen-xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-24 items-center">
+<div class="order-2 lg:order-1">
+<p class="font-label-caps text-champagne-gold text-xs tracking-[0.4em] mb-6 uppercase">Featured Performance</p>
+<h2 class="font-headline-lg text-4xl md:text-5xl text-on-primary mb-8">The Resilience of Vidya</h2>
+<p class="text-body-lg text-on-primary/60 mb-8 leading-relaxed">In 'The Wedding Gift', Chitra brought to life a character of profound depth and silent strength. The performance was lauded for its nuanced emotional range, capturing the subtle shifts between vulnerability and unwavering resolve in a complex social landscape.</p>
+<a class="inline-flex items-center gap-4 group" href="#">
+<span class="font-label-caps text-xs text-champagne-gold tracking-widest uppercase group-hover:mr-2 transition-all">Explore Character Study</span>
+<span class="w-12 h-px bg-champagne-gold"></span>
+</a>
+</div>
+<div class="order-1 lg:order-2 relative aspect-[4/5] overflow-hidden shadow-2xl">
+<img alt="Vidya Character Portrait" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO-7VTMeG4D3xbuqNaIWqTyJiMBhFHhnQFcblduEXLrc4ym1ggJI63KJN80Gmam2kQV5P0PKH-Egev-U95601-pqX_gT2_0WkmL0glfb2bpxNIiQovCecXR5AEXZ5XKFTYkida_qu0Dc1NyMGPveVv2TOy2xTADDcSE69Zn_QRlHFTND9gc0xu4rAI2K_i39qfzyNo5QzPtPJL1KW2abM6CjikQmgf06A_5wP2scG1KuuBRMppBBq8644MGD2OgfdAidBH7JCVsw"/>
+<div class="absolute inset-0 border-[20px] border-matte-black/20"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Music & Performances -->
+<section class="py-section-gap-lg bg-matte-black">
+<div class="text-center mb-20 md:mb-24 px-margin-mobile">
+<h2 class="font-headline-lg text-on-primary text-4xl md:text-5xl mb-4">Rhythm &amp; Grace</h2>
+<p class="text-champagne-gold/60 font-label-caps text-xs tracking-[0.3em] uppercase">Visual Performances &amp; Musical Journeys</p>
+</div>
+<div class="flex overflow-x-auto pb-12 gap-8 px-margin-mobile md:px-margin-desktop no-scrollbar scroll-smooth">
+<!-- Video Teaser 1 -->
+<div class="min-w-[85vw] md:min-w-[600px] aspect-video relative group cursor-pointer overflow-hidden rounded-sm border border-white/5">
+<img alt="Performance Still" class="w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDil-LGdnFYyxkAL0a17VoS56dq-vxZ_QB1DNUla0D8-xSdhnILvsGNlhXTZCX45e2ze5Gv270Ycc5nIGiRv48Vze9v9WzZVE2jLXCUj3AtE97ufYgr6H1gbCk7UZOf1r14IEmJGn6UmHXUB5BR7S0bMdPIQn8IhkofpAaYjdncyIaZAXiU82dfie1V9rUdkN89McWTF7pcdIWk76Atpp8hi-R92SUiuiwirh-85mOKaHhBWBpEppi6bT7NOnWnj5rFz9dfGSA44g"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 md:w-20 md:h-20 rounded-full border border-champagne-gold/50 flex items-center justify-center bg-matte-black/40 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-champagne-gold text-3xl md:text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-6 left-6">
+<p class="font-label-caps text-[10px] text-champagne-gold tracking-widest mb-1">DREAM SEQUENCE</p>
+<h4 class="font-headline-md text-lg md:text-xl text-on-primary">Midnight Waltz</h4>
+</div>
+</div>
+<!-- Video Teaser 2 -->
+<div class="min-w-[85vw] md:min-w-[600px] aspect-video relative group cursor-pointer overflow-hidden rounded-sm border border-white/5">
+<img alt="Performance Still" class="w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXGejQifPYJc4aK-6VquPKi9Acvpw2THEwcLnkdz8XPANEIVSJjc75giuti6FwB1Z3Ybxm8bGrBIz3f9UhWUtKz6Coz2mt5Oci-kXZtvyqx03RJ8RtvNbI2yYG6Mi9ESNLDZuy4xtlmGT18H0wMvfTfNrxKIyYfZ1BsVssJn8P0JG24n1EwRuoQv-Unl49rPI0Zf2xGVaGzTKZQ11yPmPdL6CvasXyvpMJWW-8Gq2MdnpGmjHd6iFPkHnlp-Vlt9ioIEPrmv5wwQ"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 md:w-20 md:h-20 rounded-full border border-champagne-gold/50 flex items-center justify-center bg-matte-black/40 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-champagne-gold text-3xl md:text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-6 left-6">
+<p class="font-label-caps text-[10px] text-champagne-gold tracking-widest mb-1">MUSICAL NUMBER</p>
+<h4 class="font-headline-md text-lg md:text-xl text-on-primary">Echoes of the Heart</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Behind the Scenes -->
+<section class="py-section-gap-lg px-margin-mobile md:px-margin-desktop bg-black">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col items-center mb-16 md:mb-20">
+<h2 class="font-headline-lg text-on-primary text-4xl md:text-5xl text-center mb-6">Between Frames</h2>
+<p class="text-champagne-gold/60 font-label-caps text-[10px] tracking-widest uppercase">The Documentary Gallery</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+<div class="space-y-4 md:space-y-8">
+<div class="overflow-hidden rounded-sm aspect-[4/5] border border-white/5">
+<img alt="BTS 1" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVSnVvpZxLkuxbG64bWv9saeTgfkIO3O-a2JJoRhbQlw_YrcV21SHJJhkCa_lNO4k49IebVHGiJjVrjfRZSO4L7k_VCVHDC3dd3NWmduu7x4wZio3ozWdAaWeRky3vgMPNRofZfjdSZPAzRe32tzJUYg4NApzA8ju47Pcr3maJm3XTgawPjG4hW5ErMOz100BtTIrRvnyOoYeW2xukzETSRR3XVWkPGsDuNTCAM6rcuTjb9q7FOzEXMS9VAsn4jdKldgmVpgxLiw"/>
+</div>
+<div class="overflow-hidden rounded-sm aspect-square border border-white/5">
+<img alt="BTS 2" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9UNmtqT7wD417cocB9qvEJM-jckkjJmfSf-JxjIMxbyRIBwnzZ6O7MdvfKgiroSpAQ5VlK5lkFpEsM10B_sYPkQ9k7Txln8hd7kzxk2IPdy0H530GyNIHYuVjsT1cIQKiahfVL3LxVBL2AG32xrazrrf6Ka7fVQAk5SWGs7ficml8j0c2QLaskrRz6zcpjMm3hYow3orEmTBdNF4t8CvqqJ0qaCUfQz7ODYI_Xk8-2rgcmJk5s47Qra86qLvi-ohoQraNXhSYlQ"/>
+</div>
+</div>
+<div class="space-y-4 md:space-y-8 pt-12">
+<div class="overflow-hidden rounded-sm aspect-[3/4] border border-white/5">
+<img alt="BTS 3" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhG1XSJO9zd4uAV2cp-CHpMq8PuCS_fWzmVCYxIQ2yvt37Q1GWFwp32BSysn-2IeV0rH81Ixvxy1NHMEgtk4JMmzf_KzLXQtfC2mtdwsmbwp5hzIG2CZ7DRv4rSim1bzJK1540iic3PMxHNa-9kzO3iAHuygIy_FCvdUjl92CGrqDkIeJf_GWkpziTTNwzBWhlrw5kM6JibSKMrxpFpvJ3gTaMyII9yLaONlc9-z4sM5Eo49h7TccAV59IOWVaPxASJn5nyxE8hg"/>
+</div>
+<div class="overflow-hidden rounded-sm aspect-[4/5] border border-white/5">
+<img alt="BTS 4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNu59yh_lJzk6Pri03-CrXMNi-N7Np0ctFgCk_RG-EVxg3aX7zVGwNK7Iq2rOEvlKaZY4ze2aFsmhEp2biFR4yhMCYwTeCjElPRmKisILqKryyj2_AlYE2cCnpKqUUk9ZTlTnsARRex29abGRyq4sn71aeUanH_NRjYsfW_oXInOAE61jp4OhUqmFuNmJcatIq5XNrvu3qqCPYHIKNhLLofhcMmlenTXVabuegmCLlIhrfM-FumYm2Pv_ixGxkoBEmuqj1kl3fzQ"/>
+</div>
+</div>
+<div class="hidden md:block space-y-8">
+<div class="overflow-hidden rounded-sm aspect-square border border-white/5">
+<img alt="BTS 5" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYMwQrhnZNPNXCIqY3I8X7v5aPukoe2HSBUKKHfLMRjmX97GJR1jg8APBWc5DGwc7IBo4YBTH-3S4QhxEDmk3JxZe1mUrp7rb4XsZx77sJwsw3Zx8YzkvJJUSni-u1oEZl75rxlwb4lImmlEEFeWo82SdvArnit3xZB0l4eoZjlVxKrcXn7G0hG38e0iziAJg_IDHxAqSTdyMzCfm7KhZYEqLmp4KHcPbn8evw1pK--pb1oYBtc19aLPr6liXaMVRM0JtY0rwK6g"/>
+</div>
+<div class="overflow-hidden rounded-sm aspect-[4/5] border border-white/5">
+<img alt="BTS 6" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy7ycA7fdASBRspfIQecHZO53nP15XugXIlWX6UGMEKmbtxPYdjGx2jOGbyRinJ1B5R1JFYrmUYsztWrFjU2yVBdbkI44s6uM_x50M3NKSx0ISGXRnG9nXsz64UvDXhSpefxQ0SKLKiAo-zirUQvqgk_fC7OslO_P_GDQISyLvRwkrb8_fnO3XJdFRE3-GqS8ErF4Mz4mkkQ3AyI8VtB8qfrZ0hRAZd3gzZJnlub9wL093SGfbrF97O0DIl2r88YuSJaQfolsrKQ"/>
+</div>
+</div>
+<div class="hidden md:block space-y-8 pt-12">
+<div class="overflow-hidden rounded-sm aspect-[3/4] border border-white/5">
+<img alt="BTS 7" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa0qmzg7Wbrkk781URdL8EsK-6WEJP5ZUu0kZr5Lk2Y7NOauTADcIWlccLvigFuVhpo_oXbbfhLs7UO6OYj-hyqqearWdU1AiBOc8HUMsyxMXizWwq2vIhu_QSY76WVvQwy92k3pFBXZEn9ePJpa6r0m6xNRTvs5-9NvIIwlggxOAzbFOhBdY8xph9AEcplDOLlHmVFqK5scnRRiE2bMv--MwZwcHr1q4hgOB4IZUg57alrd62sb2H8GfvTUe-7h4A60Qx8wpkaw"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Projects -->
+<section class="py-section-gap-lg bg-matte-black relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<div class="w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-champagne-gold via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto text-center px-margin-mobile">
+<p class="font-label-caps text-champagne-gold text-xs md:text-sm tracking-[0.5em] mb-12 uppercase">Looking Forward</p>
+<div class="group cursor-pointer mb-20">
+<p class="font-label-caps text-on-primary/40 text-[10px] tracking-widest mb-4 uppercase">Project Alpha • Coming 2025</p>
+<h2 class="font-headline-lg text-4xl md:text-6xl text-on-primary mb-6 group-hover:text-champagne-gold transition-colors italic">Whispers in the Wind</h2>
+<div class="h-px w-24 bg-champagne-gold mx-auto group-hover:w-48 transition-all duration-700"></div>
+<p class="mt-8 text-on-primary/60 font-body-md max-w-lg mx-auto leading-relaxed">A modern noir exploration of identity and secrets, currently in post-production. Directed by a visionary new voice in international cinema.</p>
+</div>
+<div class="group cursor-pointer">
+<p class="font-label-caps text-on-primary/40 text-[10px] tracking-widest mb-4 uppercase">Legacy Project • In Development</p>
+<h2 class="font-headline-lg text-4xl md:text-6xl text-on-primary mb-6 group-hover:text-champagne-gold transition-colors italic">The Infinite Canvas</h2>
+<div class="h-px w-24 bg-champagne-gold mx-auto group-hover:w-48 transition-all duration-700"></div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black py-24 px-margin-mobile md:px-margin-desktop border-t border-white/10">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="text-center md:text-left">
+<p class="font-label-caps text-champagne-gold text-xs tracking-[0.3em] mb-4 uppercase">Management &amp; Inquiries</p>
+<p class="font-body-lg text-on-primary">studio@chitrashukla.com</p>
+</div>
+<div class="flex flex-col items-center">
+<h4 class="font-headline-lg text-3xl text-on-primary mb-4">CS</h4>
+<p class="font-label-caps text-on-primary/30 text-[10px] tracking-widest uppercase">© 2024 Chitra Shukla. All Rights Reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-primary/60 hover:text-champagne-gold transition-colors font-label-caps text-[10px] tracking-widest uppercase" href="#">Instagram</a>
+<a class="text-on-primary/60 hover:text-champagne-gold transition-colors font-label-caps text-[10px] tracking-widest uppercase" href="#">Twitter</a>
+<a class="text-on-primary/60 hover:text-champagne-gold transition-colors font-label-caps text-[10px] tracking-widest uppercase" href="#">IMDb</a>
+</div>
+</div>
+</footer>
+</body></html>

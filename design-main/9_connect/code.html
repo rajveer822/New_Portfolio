@@ -1,0 +1,280 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@100..900&amp;family=Montserrat:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#e6e2dc",
+            "surface-bright": "#fff8f3",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#706f6e",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface": "#fff8f3",
+            "on-surface-variant": "#484740",
+            "inverse-surface": "#353026",
+            "on-primary-container": "#716f6a",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#c9c6c0",
+            "on-error-container": "#93000a",
+            "on-secondary-container": "#785d1c",
+            "on-background": "#201b12",
+            "on-primary-fixed-variant": "#484743",
+            "inverse-primary": "#c9c6c0",
+            "surface-container-high": "#f2e7d8",
+            "on-tertiary-fixed-variant": "#474646",
+            "on-secondary-fixed-variant": "#5b4302",
+            "secondary-container": "#fed88b",
+            "surface-tint": "#605e5a",
+            "background": "#fff8f3",
+            "surface-container": "#f8ecde",
+            "secondary": "#755a1a",
+            "surface-dim": "#e3d8cb",
+            "secondary-fixed": "#ffdf9f",
+            "on-primary-fixed": "#1c1c18",
+            "on-tertiary-fixed": "#1c1b1b",
+            "tertiary": "#5f5e5e",
+            "error": "#ba1a1a",
+            "surface-container-highest": "#ece1d3",
+            "outline-variant": "#c9c6bd",
+            "inverse-on-surface": "#fbefe1",
+            "on-primary": "#ffffff",
+            "tertiary-container": "#f6f3f2",
+            "tertiary-fixed-dim": "#c8c6c5",
+            "primary-container": "#f7f3ed",
+            "surface-variant": "#ece1d3",
+            "outline": "#79776f",
+            "tertiary-fixed": "#e5e2e1",
+            "on-error": "#ffffff",
+            "secondary-fixed-dim": "#e6c277",
+            "on-surface": "#201b12",
+            "surface-container-low": "#fdf2e4",
+            "on-secondary-fixed": "#261a00",
+            "matte-black": "#111111",
+            "ivory-white": "#F7F3ED",
+            "champagne-gold": "#D6B36A"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "container-max": "1280px",
+            "unit": "8px",
+            "margin-desktop": "64px",
+            "gutter": "32px",
+            "margin-mobile": "24px",
+            "section-gap-lg": "12rem",
+            "section-gap-sm": "6rem"
+          },
+          "fontFamily": {
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "display-xl": ["Playfair Display"],
+            "label-caps": ["Montserrat"],
+            "editorial-heading": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "300"}],
+            "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+            "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+            "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+            "display-xl": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+            "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24
+    }
+    .cinematic-overlay {
+      background: linear-gradient(to bottom, rgba(255, 248, 243, 0) 0%, rgba(255, 248, 243, 0.8) 80%, #fff8f3 100%)
+    }
+    .film-grain {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.02;
+      background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBDTdJa212O1nJjh7qG0Ne6W_hRkR8c8iFHbzKDMqaWe1W4LC4aOsKj1XhJFtWUc5wswR-Ezs1p1aOsf2jmqJsUD9wxdtTqeYRcdQi_WOwUFvTDRYgWSQ6sk8BuojbWyQmp67zXFIxuisLpekNe5atSOB8JonVMceqmqxibKWRab9vhENCtMEMEnu2GMHM2ShsOS_OKEN8im9Nw-O6w8xBfLCSQRALNzy1NCH-EmQmkt224k0__BYUFToJr6lge0l5gDwz4mvbanQ)
+    }
+    .editorial-underline {
+      position: relative
+    }
+    .editorial-underline::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background-color: #D6B36A;
+      transition: width 0.6s cubic-bezier(0.19, 1, 0.22, 1)
+    }
+    .editorial-underline:hover::after {
+      width: 100%
+    }
+    body {
+      min-height: 100dvh;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-champagne-gold selection:text-matte-black overflow-x-hidden">
+<div class="film-grain"></div>
+<nav class="fixed top-0 left-0 w-full z-40 px-margin-mobile md:px-margin-desktop py-6 flex items-center justify-between">
+<a class="flex items-center gap-2 group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:text-champagne-gold transition-colors">arrow_back</span>
+<span class="font-label-caps text-primary group-hover:text-champagne-gold transition-colors">BACK</span>
+</a>
+<div class="font-headline-md text-lg tracking-widest text-matte-black">CHITRA SHUKLA</div>
+<div class="w-12"></div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[618px] flex flex-col items-center justify-center pt-24">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center opacity-30 scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuADhv6hN0H0ems-j4ia8jpq-t8cBgQdyTRmsdS4XhYbdHugLoQpXKB9_bFtEy-5Gc7C95UO4Ghb3rmhqo1JIjcDeQfZ3QZsG-0fTQyNNfYv1vEbCMmdTiUUwSDx2lF6Vg0T8V0nUb9Suam_iiz8-O9edUoxAZDOxKXJ0cbWPUGmtvbHi8PPzZD9fzWa48pqVwdsUzj8EF1uwYit4DxrBfyos8aFMj8wCm1ihYgCvQf8ZXAgZZRs3iahC0k8hNLBPxo5YiM_lcYgrg');"></div>
+<div class="absolute inset-0 cinematic-overlay"></div>
+</div>
+<div class="relative z-10 text-center px-gutter max-w-4xl">
+<span class="font-label-caps text-champagne-gold mb-6 block tracking-[0.4em]">CONTACT</span>
+<h1 class="font-display-xl text-matte-black mb-8 leading-none">Collaborations</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto italic">
+          Crafting cinematic stories through intentional partnership and visionary storytelling. 
+          Open for international inquiries and creative unions that transcend the ordinary.
+        </p>
+</div>
+</section>
+<!-- Categories Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap-sm max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Category Items -->
+<div class="flex flex-col items-center text-center p-8 border border-outline-variant hover:border-champagne-gold transition-colors duration-500 bg-surface-container-low/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-champagne-gold text-3xl mb-4">movie_edit</span>
+<h3 class="font-label-caps text-matte-black mb-4">FILM &amp; CREATIVE</h3>
+<p class="font-label-caps text-[11px] text-on-surface-variant mb-6 uppercase leading-relaxed">Inquiries regarding features, commercials, and artistic direction.</p>
+<a class="editorial-underline font-label-caps text-[10px] text-primary" href="mailto:creative@chitra.com">ENQUIRE</a>
+</div>
+<div class="flex flex-col items-center text-center p-8 border border-outline-variant hover:border-champagne-gold transition-colors duration-500 bg-surface-container-low/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-champagne-gold text-3xl mb-4">newspaper</span>
+<h3 class="font-label-caps text-matte-black mb-4">MEDIA &amp; PRESS</h3>
+<p class="font-label-caps text-[11px] text-on-surface-variant mb-6 uppercase leading-relaxed">For interviews, press kits, and editorial feature requests.</p>
+<a class="editorial-underline font-label-caps text-[10px] text-primary" href="mailto:press@chitra.com">CONTACT</a>
+</div>
+<div class="flex flex-col items-center text-center p-8 border border-outline-variant hover:border-champagne-gold transition-colors duration-500 bg-surface-container-low/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-champagne-gold text-3xl mb-4">diamond</span>
+<h3 class="font-label-caps text-matte-black mb-4">BRAND PARTNERS</h3>
+<p class="font-label-caps text-[11px] text-on-surface-variant mb-6 uppercase leading-relaxed">Collaborations with luxury brands and international aesthetics.</p>
+<a class="editorial-underline font-label-caps text-[10px] text-primary" href="mailto:brands@chitra.com">PROPOSE</a>
+</div>
+<div class="flex flex-col items-center text-center p-8 border border-outline-variant hover:border-champagne-gold transition-colors duration-500 bg-surface-container-low/30 backdrop-blur-sm">
+<span class="material-symbols-outlined text-champagne-gold text-3xl mb-4">work</span>
+<h3 class="font-label-caps text-matte-black mb-4">MANAGEMENT</h3>
+<p class="font-label-caps text-[11px] text-on-surface-variant mb-6 uppercase leading-relaxed">General professional representation and scheduling inquiries.</p>
+<a class="editorial-underline font-label-caps text-[10px] text-primary" href="mailto:mgmt@chitra.com">DIRECT LINE</a>
+</div>
+</div>
+</section>
+<!-- Professional Form Section -->
+<section class="py-section-gap-sm px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+<div class="space-y-8">
+<h2 class="font-headline-lg text-matte-black">Begin the <br/>Conversation</h2>
+<p class="font-label-caps text-[12px] text-on-surface-variant leading-relaxed uppercase">
+            Please allow 48 hours for a thoughtful response. Our team curates every inquiry to ensure alignment with Chitra’s creative philosophy.
+          </p>
+<div class="pt-8 border-t border-outline-variant space-y-4">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-champagne-gold">location_on</span>
+<span class="font-label-caps text-[11px]">PARIS / MUMBAI / LOS ANGELES</span>
+</div>
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-champagne-gold">mail</span>
+<span class="font-label-caps text-[11px]">OFFICE@CHITRASHUKLA.COM</span>
+</div>
+</div>
+</div>
+<form class="space-y-12">
+<div class="relative group">
+<input class="peer w-full bg-transparent border-0 border-b border-outline py-4 focus:ring-0 focus:border-matte-black transition-colors text-matte-black placeholder-transparent font-label-caps text-[11px]" id="name" placeholder=" " type="text"/>
+<label class="absolute left-0 top-4 font-label-caps text-[10px] text-on-surface-variant transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-4 peer-focus:-top-4 peer-focus:text-[10px] peer-focus:text-matte-black" for="name">FULL NAME</label>
+</div>
+<div class="relative group">
+<input class="peer w-full bg-transparent border-0 border-b border-outline py-4 focus:ring-0 focus:border-matte-black transition-colors text-matte-black placeholder-transparent font-label-caps text-[11px]" id="email" placeholder=" " type="email"/>
+<label class="absolute left-0 top-4 font-label-caps text-[10px] text-on-surface-variant transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-4 peer-focus:-top-4 peer-focus:text-[10px] peer-focus:text-matte-black" for="email">EMAIL ADDRESS</label>
+</div>
+<div class="relative group">
+<select class="peer w-full bg-transparent border-0 border-b border-outline py-4 focus:ring-0 focus:border-matte-black transition-colors text-matte-black font-label-caps text-[10px]" id="subject">
+<option disabled="" selected="" value="">NATURE OF INQUIRY</option>
+<option value="creative">FILM COLLABORATION</option>
+<option value="brand">BRAND PARTNERSHIP</option>
+<option value="press">PRESS &amp; MEDIA</option>
+<option value="other">OTHER</option>
+</select>
+</div>
+<div class="relative group">
+<textarea class="peer w-full bg-transparent border-0 border-b border-outline py-4 focus:ring-0 focus:border-matte-black transition-colors text-matte-black placeholder-transparent resize-none font-label-caps text-[11px]" id="message" placeholder=" " rows="4"></textarea>
+<label class="absolute left-0 top-4 font-label-caps text-[10px] text-on-surface-variant transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-4 peer-focus:-top-4 peer-focus:text-[10px] peer-focus:text-matte-black" for="message">YOUR MESSAGE</label>
+</div>
+<button class="w-full py-6 border border-matte-black text-matte-black font-label-caps hover:bg-matte-black hover:text-ivory-white transition-all duration-500 flex items-center justify-center gap-4 group" type="submit">
+            SEND INQUIRY
+            <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</form>
+</div>
+</section>
+<!-- Visual Break -->
+<section class="h-[530px] relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-fixed bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDWVBTVulfqH9zHFxU9Ccq5_z-ibwcAa1vVJoO-PoF9zlw9-W_UQ3DKPFqIrXLii8e6UkTDf24Pro7l-zA36TjpyLMdVnAz24riI_yg0cQc6cmjSBWou9ORPo8mO_wMDpHeonUmzrGihrTa-8lVHSKbOlhR6Yww0HdUN513Lq2tGLdEt1XVCYTndggAZGFeJaUz2i2goxuW2k3YgZZsJnrqsTk3_Eao89bpeFuXAvTsmsCITDMgCo8ZDnlJG-HMRIcf8Z7V2sllkw');"></div>
+<div class="absolute inset-0 bg-matte-black/30"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<p class="font-display-xl text-ivory-white opacity-90 italic text-4xl md:text-7xl">Timeless Vision.</p>
+</div>
+</section>
+</main>
+<footer class="bg-matte-black text-ivory-white py-24 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-col items-center">
+<div class="font-headline-lg text-4xl mb-12 tracking-widest">CHITRA SHUKLA</div>
+<div class="flex gap-12 mb-16">
+<a class="group" href="#"><span class="font-label-caps text-[10px] tracking-[0.3em] group-hover:text-champagne-gold transition-colors">INSTAGRAM</span></a>
+<a class="group" href="#"><span class="font-label-caps text-[10px] tracking-[0.3em] group-hover:text-champagne-gold transition-colors">VIMEO</span></a>
+<a class="group" href="#"><span class="font-label-caps text-[10px] tracking-[0.3em] group-hover:text-champagne-gold transition-colors">TWITTER</span></a>
+</div>
+<div class="w-full max-w-lg h-[1px] bg-white/10 mb-12"></div>
+<div class="flex flex-col md:flex-row justify-between w-full font-label-caps text-[9px] text-white/50 tracking-widest gap-8">
+<p>© 2024 CHITRA SHUKLA STUDIO. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-8">
+<a class="hover:text-ivory-white transition-colors" href="#">PRIVACY POLICY</a>
+<a class="hover:text-ivory-white transition-colors" href="#">TERMS OF SERVICE</a>
+</div>
+<p>DESIGNED BY THE MUSEUM COLLECTIVE</p>
+</div>
+</div>
+</footer>
+<!-- Nav Dock -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50">
+<div class="bg-ivory-white/90 backdrop-blur-xl border border-outline-variant/30 flex gap-1 px-2 py-2 rounded-full shadow-2xl">
+<a class="p-4 text-matte-black hover:text-champagne-gold transition-colors" href="#"><span class="material-symbols-outlined">home</span></a>
+<a class="p-4 text-matte-black hover:text-champagne-gold transition-colors" href="#"><span class="material-symbols-outlined">movie</span></a>
+<a class="p-4 text-matte-black hover:text-champagne-gold transition-colors" href="#"><span class="material-symbols-outlined">person</span></a>
+<a class="p-4 bg-matte-black text-ivory-white rounded-full" href="#"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mail</span></a>
+</div>
+</div>
+</body></html>
